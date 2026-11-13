@@ -1,0 +1,8 @@
+{
+  "ARG_or_ARB_phrase": "antibiotic[-\\s]+resistan\\w*|antimicrobial[-\\s]+resistan\\w*|resistan\\w*[-\\s]+gene\\w*|\\bresistom\\w*|\\bARGs?\\b|\\bARB\\b|\\bAMR\\b|抗生素.{0,8}(?:抗性|耐药)|耐药(?:菌|性)|抗性基因",
+  "annotation_database": "\\bCARD\\b|\\bResFinder\\b|\\bARG[- ]?OAP\\b|\\bSARG\\b|\\bMEGARes\\b|\\bDeepARG\\b|Comprehensive Antibiotic Resistance Database",
+  "named_gene": "\\b(?:sul[123]|tet\\s*\\(?[A-Z][A-Z0-9]?\\)?|erm\\s*\\(?[A-Z]\\)?|bla(?:[A-Z][A-Z0-9_-]{0,12})?|qnr[ABSCD]|aac\\(?[36]|aph\\(?[23]|aadA\\d*|dfrA\\d*|cat[AB]\\d*|cmlA\\d*|floR|str[AB]|van[ABCD]|mec[AC]|mcr[- ]?[1-9]|mef[AE]|msr[AD])\\b",
+  "ARB_phenotype": "antibiotic susceptibility|antimicrobial susceptibility|minimum inhibitory concentration|\\bMIC\\b|Kirby[- ]Bauer|(?:disk|disc)[- ]diffusion|antibiogram|resistan\\w*[-\\s]+bacteri\\w*|\\bCLSI\\b|\\bEUCAST\\b",
+  "proxy": "\\bintI[12]\\b|\\bintegron\\w*|\\bplasmid\\w*|mobile genetic element\\w*|\\bMGEs?\\b|\\bqacE(?:delta|Δ)?1?\\b|antibiotic\\w*|antimicrobial\\w*",
+  "expanded_resistance_context": "\\bresistan\\w*|\\b(?:Resfams|ARDB|ARGminer|RGI|BacMet|aac\\w*|aph\\w*|acr[AB]|mex[ABEFXY]|oqx[AB]|oqxAB|mph[AB]|optrA|cfr|van[A-Z]|ampicillin|vancomycin|carbapenem\\w*|multidrug|aminoglycoside\\w*|tetracycline\\w*|sulfonamide\\w*|chloramphenicol|erythromycin|sulfamethoxazole|trimethoprim)\\b|耐药|抗药|抗生素抗性"
+}

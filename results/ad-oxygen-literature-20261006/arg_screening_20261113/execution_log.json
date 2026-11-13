@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-13",
+  "baseline_commit": "da505b9b80e8924c9e9aa9fe407bb7bb45c70437",
+  "steps": [
+    {
+      "order": 1,
+      "action": "Lock merge list verified_fulltext=true; reconcile with current omics screening",
+      "papers": 388
+    },
+    {
+      "order": 2,
+      "action": "SHA-bound cache reuse; native parsing of uncached saved files and supported ZIP members; local pattern search",
+      "main_files": 402,
+      "registered_accompanying_files": 153,
+      "zip_members": 5
+    },
+    {
+      "order": 3,
+      "action": "Review phrase/database/gene/phenotype/proxy contexts; distinguish bibliography, software, unrelated gene functions and original measurements"
+    },
+    {
+      "order": 4,
+      "action": "OCR first 34 low/abnormal-text image pages; visually inspect low-output pages; add 12 fragmented-text/table/figure pages after context review",
+      "total_file_pages_OCR": 46,
+      "new_ARG_studies": 0
+    },
+    {
+      "order": 5,
+      "action": "Read methods, ARG/ARB results/discussion and key figures for 8 directly measured studies; revisit methods/results for 5 drug-removal proxy studies"
+    },
+    {
+      "order": 6,
+      "action": "Preserve 51 identity-pending scanned attachments separately; list unsupported 3D ZIP model, uncertain originals, and missing stored Annex A–C"
+    },
+    {
+      "order": 7,
+      "action": "Write 9-sheet workbook, 388 paper states, 8 evidence cards, 31 comparison records and 18 outcome entries; validate links, counts and original SHA"
+    }
+  ],
+  "external_literature_queries": [],
+  "downloads_of_PDF_or_FASTQ": 0,
+  "pending": "attachment_gaps.json; remaining_unscreened_paper_ids is empty",
+  "rebuild": "scripts/scan.py -> scripts/ocr.py -> scripts/finalize_scan.py -> scripts/curate.py -> scripts/build.py. Full intermediate text is recreated locally, not committed. Reading judgments are snapshots, not an automatic substitute for reading new sources."
+}
