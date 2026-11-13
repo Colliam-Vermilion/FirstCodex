@@ -65,5 +65,5 @@ R08462的20mL/d和0.03L/L/d以0.7L局部单元为基准，SMA全系统3.7L另算
 (O/'scripts').mkdir(exist_ok=True)
 for name in ['extract.py','build.py','deliver.py']:
  shutil.copy(Path('/workspace/shotgun-conditions-20261113')/name,O/'scripts'/name)
-f=D/'README.md';s=f.read_text();anchor='**实验条件比较（2026-11-13）：**[22篇shotgun论文的分组、供氧与测序设计Excel](experimental_conditions_20261113/shotgun_AD_experimental_conditions.xlsx) · [比较口径与来源说明](experimental_conditions_20261113/README.md)。仅新增条件比较成果；原文献库、项目状态和原件未改。\n\n';s=s.replace('\n\n','\n\n'+anchor,1);f.write_text(s)
+f=D/'README.md';s=f.read_text();anchor='**实验条件比较（2026-11-13）：**[22篇shotgun论文的分组、供氧与测序设计Excel](experimental_conditions_20261113/shotgun_AD_experimental_conditions.xlsx) · [比较口径与来源说明](experimental_conditions_20261113/README.md)。仅新增条件比较成果；原文献库、项目状态和原件未改。\n\n';s=s.replace(anchor,'');s=s.replace('\n\n','\n\n'+anchor,1);f.write_text(s)
 print(json.dumps({'checks':checks,'manifest':manifest},ensure_ascii=False))
