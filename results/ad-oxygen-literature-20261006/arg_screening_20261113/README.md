@@ -4,6 +4,12 @@
 
 [下载Excel：ARG_screening_388_fulltexts.xlsx](ARG_screening_388_fulltexts.xlsx) · [388篇逐篇状态CSV](paper_screening_status_388_utf8.csv) · [8篇直接研究CSV](direct_studies_utf8.csv) · [附件缺口](attachment_gaps_utf8.csv) · [精读证据卡](evidence_cards/)
 
+## 8篇全文精读与综合判断（2026-11-13）
+
+[中文全文精读报告：ARG_fulltext_synthesis_zh.md](ARG_fulltext_synthesis_zh.md)包含8篇逐篇总结、横向对照、组会结论与证据边界。本次重新阅读正文及已确认归属补充材料，不重筛388篇；原筛查结果、原分类和人工判断保留。精读进一步核实了剂量与甲烷代价、总ARG与单基因相反方向、声音与供氧的区别，以及DNA功能注释不能当作表达或水平转移实测。
+
+报告另记录R06626引物表疑点、R13671 Highlights的3.92%与正文4.1%口径、R09568缺失Annex A–C及正文另引Annex D等尚待核实事项。
+
 ## 先读哪些论文
 
 |ID与正文|实测内容|供氧比较能回答什么|先看的图及发现|
@@ -13,7 +19,7 @@
 |[R12985，Agga & Loughrin 2026](../original_files/R12985/fulltext/fulltext__published__f42e1cfc61ed462e.pdf) · [证据卡](evidence_cards/R12985.md)|DNA宏基因组resistome检出数与read counts|MAT/CON可比；MST/SND可在相同声音背景下比较；每条件仅1罐|PDF p4–5 Figs.2–4：微曝气并未显著降低总ARG读数；仅声音单独处理p=.035。与R09236共用实验和数据，不重复计ARG研究|
 |[R09568，Piaggio et al. 2023](../original_files/R09568/fulltext/fulltext__published__393322098ea47587.pdf) · [证据卡](evidence_cards/R09568.md)|ARG qPCR及SMX/TMP选择平板ARB计数|全程微曝气，变化为投药/停药和膜两侧；没有ARG/ARB的同期厌氧对照|PDF pp13–15 Figs.5–7：ARB、ARG相对丰度与膜截留的绝对浓度是不同结果|
 |[R12562，Xu et al. 2026](../original_files/R12562/fulltext/fulltext__published__5e2da5c213ea560e.pdf) · [证据卡](evidence_cards/R12562.md)|DNA ARGs-OAP/SARG，ARG/16S|3个TC剂量下空气NBW/去离子水均测；可比较NBW处理，不能单独归因O₂|PDF p6 Fig.3及SI Fig.S3：总ARG下降幅度依TC而异；2 mg/L时四环素ARG反而微增0.4%|
-|[R13671，Shan et al. 2026](../original_files/R13671/fulltext/fulltext__published__7c2c100619417848.pdf) · [证据卡](evidence_cards/R13671.md)|DNA ARGs-OAP/SARG，ARG/16S|37°C和25°C分别有NBW/水对照；不跨温度混比，不把NBW效应全部归于氧|PDF p6 Fig.3：正文d49总量差异仅0.1%/4.1%，且部分基因升高；摘要3.92%的口径未解决|
+|[R13671，Shan et al. 2026](../original_files/R13671/fulltext/fulltext__published__7c2c100619417848.pdf) · [证据卡](evidence_cards/R13671.md)|DNA ARGs-OAP/SARG，ARG/16S|37°C和25°C分别有NBW/水对照；不跨温度混比，不把NBW效应全部归于氧|PDF p6 Fig.3：正文d49总量差异仅0.1%/4.1%，且部分基因升高；Highlights 3.92%的口径未解决|
 |[R13904，2026](../original_files/R13904/fulltext/fulltext__published__16094176f2327e81.pdf) · [证据卡](evidence_cards/R13904.md)|产酸后残渣DNA CARD注释|好氧自热预处理与70°C烘箱预处理，热历程/时长/氧一起改变；不是产甲烷AD内微曝气对照|PDF p10 Fig.5：5项ARG相对丰度较低；不代表所有ARG或O₂单独效应。正文误置ermC/qnrB抗性类别，卡中注明|
 |[R12509，Liao et al. 2026](../original_files/R12509/fulltext/fulltext__published__8c04deeda2dde15d.pdf) · [证据卡](evidence_cards/R12509.md)|香蒲青贮DNA CARD/RGI|非AD；开封前后时间序列，没有同期继续厌氧保存组|PDF p5 Fig.1：接种和暴露时间相关的先升后降，不能用于判断微曝气AD效应|
 
