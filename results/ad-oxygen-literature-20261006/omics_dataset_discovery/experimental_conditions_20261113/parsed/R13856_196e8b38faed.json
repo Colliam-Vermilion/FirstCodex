@@ -1,0 +1,3618 @@
+[
+  {
+    "paragraph": 1,
+    "text": "Supporting Information"
+  },
+  {
+    "paragraph": 2,
+    "text": " "
+  },
+  {
+    "paragraph": 3,
+    "text": "Strategy to enhance semi-continuous anaerobic digestion of food waste by combined use of calcium peroxide and magnetite "
+  },
+  {
+    "paragraph": 4,
+    "text": "Lirong Zhua, Baocun Wua, Yongli Liua, Jianrui Zhanga, Rui Dengb, Li Gua"
+  },
+  {
+    "paragraph": 5,
+    "text": "Key laboratory of the Three Gorges Reservoir Region’s Eco-environments, Ministry of Education, Institute of Environment and Ecology, Chongqing University, 174 Shapingba Road, Chongqing, 400045, P.R. China"
+  },
+  {
+    "paragraph": 6,
+    "text": "School of Architecture and Urban Planning, Chongqing Jiaotong University, Chongqing 400074, P.R. China"
+  },
+  {
+    "paragraph": 7,
+    "text": ""
+  },
+  {
+    "paragraph": 8,
+    "text": ""
+  },
+  {
+    "paragraph": 9,
+    "text": "Supporting texts"
+  },
+  {
+    "paragraph": 10,
+    "text": "Text S1 Metagenomic analyses"
+  },
+  {
+    "paragraph": 11,
+    "text": "DNA extraction, library construction, and metagenomic sequencing"
+  },
+  {
+    "paragraph": 12,
+    "text": "Total genomic DNA was extracted using the E.Z.N.A.® Soil DNA Kit (Omega Bio-tek, Norcross, GA, U.S.) according to manufacturer’s instructions. Concentration and purity of extracted DNA was determined with TBS-380 and NanoDrop2000, respectively. DNA extract quality was checked on 1% agarose gel."
+  },
+  {
+    "paragraph": 13,
+    "text": "DNA extract was fragmented to an average size of about 400 bp using Covaris M220 (Gene Company Limited, China) for paired-end library construction. Paired-end library was constructed using NEXTflexTM Rapid DNA-Seq (Bioo Scientific, Austin, TX, USA). Adapters containing the full complement of sequencing primer hybridization sites were ligated to the blunt-end of fragments. Paired-end sequencing was performed on Illumina NovaSeq (Illumina Inc., San Diego, CA, USA) using NovaSeq Reagent Kits according to the manufacturer’s instructions (www.illumina.com). "
+  },
+  {
+    "paragraph": 14,
+    "text": "Sequence quality control and genome assembly"
+  },
+  {
+    "paragraph": 15,
+    "text": "The raw reads from metagenome sequencing were used to generate clean reads by removing adaptor sequences, trimming and removing low-quality reads (reads with N bases, a minimum length threshold of 50bp and a minimum quality threshold of 20) using the fastp (https://github.com/OpenGene/fastp, version 0.20.0). These high-quality reads were then assembled to contigs using MEGAHIT (parameters: kmer_min=47，kmer_max=97，step=10) ( HYPERLINK \"https://github.com/voutcn/megahit\" https://github.com/voutcn/megahit, version 1.1.2), which makes use of succinct de Bruijn graphs. Contigs with the length being or over 300 bp were selected as the final assembling result."
+  },
+  {
+    "paragraph": 16,
+    "text": "Gene prediction, taxonomy, and functional annotation"
+  },
+  {
+    "paragraph": 17,
+    "text": "Open reading frames (ORFs) in contigs were identified using MetaGene (http://metagene.cb.k.u-tokyo.ac.jp/). The predicted ORFs with length being or over 100 bp were retrieved and translated into amino acid sequences using the NCBI translation table."
+  },
+  {
+    "paragraph": 18,
+    "text": "Construction of non-redundant gene catalog "
+  },
+  {
+    "paragraph": 19,
+    "text": "A non-redundant gene catalog was constructed using CD-HIT (http://www.bioinformatics.org/cd-hit/, version 4.6.1) with 90% sequence identity and 90% coverage. Reads after quality control were mapped to the non-redundant gene catalog with 95% identity using SOAPaligner (http://soap.genomics.org.cn/, version 2.21), and gene abundance in each sample were evaluated."
+  },
+  {
+    "paragraph": 20,
+    "text": "Species and function annotation "
+  },
+  {
+    "paragraph": 21,
+    "text": "Representative sequences of non-redundant gene catalog were annotated based on the NCBI NR database using blastp as implemented in DIAMOND v0.9.19 with e-value cutoff of 1e-5 using Diamond[7] (http://www.diamondsearch.org/index.php, version 0.8.35) for taxonomic annotations. Cluster of orthologous groups of proteins (COG) annotation for the  HYPERLINK \"http://en.wikipedia.org/wiki/Representative_sequences\" representative sequences were performed using Diamond[7] (http://www.diamondsearch.org/index.php, version 0.8.35) against eggNOG database (version 4.5.1) with an e-value cutoff of 1e-5. The KEGG annotation was conducted using Diamond[7] (http://www.diamondsearch.org/index.php, version 0.8.35) against the Kyoto Encyclopedia of Genes and Genomes database (http://www.genome.jp/keeg/, version 94.2) with an e-value cutoff of 1e-5."
+  },
+  {
+    "paragraph": 22,
+    "text": "Carbohydrate active enzyme (CAZymes) annotation"
+  },
+  {
+    "paragraph": 23,
+    "text": "Carbohydrate-active enzymes annotation was conducted using hmmscan (http://hmmer.janelia.org/search/hmmscan) against CAZy database (http://www.cazy.org/) with an e-value cutoff of 1e-5."
+  },
+  {
+    "paragraph": 24,
+    "text": " "
+  },
+  {
+    "paragraph": 25,
+    "text": "References"
+  },
+  {
+    "paragraph": 26,
+    "text": "Peng Y, Leung H C M, Yiu S M, et al. IDBA-UD: a de novo assembler for single-cell and metagenomic sequencing data with highly uneven depth[J]. Bioinformatics, 2012, 28(11): 1420-1428."
+  },
+  {
+    "paragraph": 27,
+    "text": "Li D, Liu C M, Luo R, et al. MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph[J]. Bioinformatics, 2015, 31(10): 1674-1676."
+  },
+  {
+    "paragraph": 28,
+    "text": "Luo R, Liu B, Xie Y, et al. SOAPdenovo2: an empirically improved memory-efficient short-read de novo assembler[J]. Gigascience, 2012, 1(1): 18."
+  },
+  {
+    "paragraph": 29,
+    "text": "Noguchi H, Park J, Takagi T. MetaGene: prokaryotic gene finding from environmental genome shotgun sequences[J]. Nucleic acids research, 2006, 34(19): 5623-5630."
+  },
+  {
+    "paragraph": 30,
+    "text": "Fu L, Niu B, Zhu Z, et al. CD-HIT: accelerated for clustering the next-generation sequencing data[J]. Bioinformatics, 2012, 28(23): 3150-3152."
+  },
+  {
+    "paragraph": 31,
+    "text": "Li R, Yu C, Li Y, et al. SOAP2: an improved ultrafast tool for short read alignment[J]. Bioinformatics, 2009, 25(15): 1966-1967."
+  },
+  {
+    "paragraph": 32,
+    "text": "Yan Y, Kuramae E E, de Hollander M, et al. Functional traits dominate the diversity-related selection of bacterial communities in the rhizosphere[J]. The ISME journal, 2017, 11(1): 56-66."
+  },
+  {
+    "paragraph": 33,
+    "text": "Buchfink B, Xie C, Huson DH. Fast and sensitive protein alignment using DIAMOND. Nat Methods. 2015;12(1):59‐60. doi:10.1038/nmeth.3176"
+  },
+  {
+    "paragraph": 34,
+    "text": "Buchfink B, Reuter K, Drost HG. Sensitive protein alignments at tree-of-life scale using DIAMOND. Nature Methods 18, 366–368 (2021). doi:10.1038/s41592-021-01101-x"
+  },
+  {
+    "paragraph": 35,
+    "text": "Kanehisa M, Goto S. KEGG: kyoto encyclopedia of genes and genomes[J]. Nucleic acids research, 2000, 28(1): 27-30."
+  },
+  {
+    "paragraph": 36,
+    "text": "Lombard V, Ramulu H G, Drula E, et al. The carbohydrate-active enzymes database (CAZy) in 2013[J]. Nucleic acids research, 2014, 42(D1): D490-D495."
+  },
+  {
+    "paragraph": 37,
+    "text": ""
+  },
+  {
+    "paragraph": 38,
+    "text": "Text S2 Electron paramagnetic resonance (EPR) assays"
+  },
+  {
+    "paragraph": 39,
+    "text": "5, 5-dimethyl-1-pyrroline N-oxide is very sensitive to the structural changes of free radicals, so 5, 5-dimethyl-1-pyrroline n-oxide was selected as the free radical trapping agent in this study. Firstly, the samples were divided into two groups, group A was used for the determination of ·OH, and group B was used for the determination of ·O2-. In group A, only 0.01g/L CaO2 was added to one sample, and 0.01g/L CaO2 and 0.386g/L Magnetite was added to the other sample. The operation in group B was the same as that in Group A. They were then added separately to 200 mL anaerobic activated sludge and stirred at 200 RPM. Then 0.005 mL of the mixture was taken as the test sample at 120min and immediately filtered through a 0.45 μm microporous filter. 100mmol 5, 5-dimethyl-1-pyrroline N-oxide was then added to the filtrate prior to measurement by Bruker EMXplus."
+  },
+  {
+    "paragraph": 40,
+    "text": "Text S3 Cell viability"
+  },
+  {
+    "paragraph": 41,
+    "text": "Flow cytometry was conducted to further compare cell functional states in these four reactors (Fig.S4). Symbols situated in four regions refers to the different physiological status of microbial cells: Q1 (AV−/PI+) refers to debris and injured cells; Q2 (AV+/PI+) refers to necrotic (or late apoptotic) cells; Q3 (AV+/PI−) refers to early apoptotic cells, and Q4 (AV−/PI−) refers to viable cells. It can be seen that the individual addition of a small amount of CaO2 or magnetite did not significantly increase the proportion of the living cells. However, when they were combined used, the percentage of living cells increased from 81.7% to 84.0%, and the early apoptotic cells and late apoptotic cells decreased from 17.9% and 0.27% to 15.7% and 0.20%, respectively. The results show that the combination of CaO2 and magnetite can enhance the viability of microorganisms, and thus improve digestive efficiency."
+  },
+  {
+    "paragraph": 42,
+    "text": ""
+  },
+  {
+    "paragraph": 43,
+    "text": ""
+  },
+  {
+    "paragraph": 44,
+    "text": "Supporting figures"
+  },
+  {
+    "paragraph": 45,
+    "text": "Fig.S1 Methane production in 12 hours."
+  },
+  {
+    "paragraph": 46,
+    "text": ""
+  },
+  {
+    "paragraph": 47,
+    "text": "Fig.S2 VFA changes in 12 hours."
+  },
+  {
+    "paragraph": 48,
+    "text": ""
+  },
+  {
+    "paragraph": 49,
+    "text": ""
+  },
+  {
+    "paragraph": 50,
+    "text": ""
+  },
+  {
+    "paragraph": 51,
+    "text": ""
+  },
+  {
+    "paragraph": 52,
+    "text": "Fig.S3 Variation of VFA composition in 12 hours(a.R1, b.R2, C.R3, d.Control)"
+  },
+  {
+    "paragraph": 53,
+    "text": ""
+  },
+  {
+    "paragraph": 54,
+    "text": ""
+  },
+  {
+    "paragraph": 55,
+    "text": ""
+  },
+  {
+    "paragraph": 56,
+    "text": "Fig.S4 Flow cytometric analysis of physiological status of microorganism cell(a.Control, b.R1, c.R2, d.R3)"
+  },
+  {
+    "paragraph": 57,
+    "text": ""
+  },
+  {
+    "paragraph": 58,
+    "text": ""
+  },
+  {
+    "paragraph": 59,
+    "text": "Table S1 The functional genes related to VFAs production in fatty acid biosynthesis pathway and ATP-binding protein"
+  },
+  {
+    "paragraph": 60,
+    "text": "KO"
+  },
+  {
+    "paragraph": 61,
+    "text": "KEGG name"
+  },
+  {
+    "paragraph": 62,
+    "text": "KO Description"
+  },
+  {
+    "paragraph": 63,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 64,
+    "text": ""
+  },
+  {
+    "paragraph": 65,
+    "text": ""
+  },
+  {
+    "paragraph": 66,
+    "text": ""
+  },
+  {
+    "paragraph": 67,
+    "text": "R1"
+  },
+  {
+    "paragraph": 68,
+    "text": "R2"
+  },
+  {
+    "paragraph": 69,
+    "text": "R3"
+  },
+  {
+    "paragraph": 70,
+    "text": "Control"
+  },
+  {
+    "paragraph": 71,
+    "text": "K00059"
+  },
+  {
+    "paragraph": 72,
+    "text": "fabG,"
+  },
+  {
+    "paragraph": 73,
+    "text": "3-oxoacyl-[acyl-carrier protein] reductase"
+  },
+  {
+    "paragraph": 74,
+    "text": "36610"
+  },
+  {
+    "paragraph": 75,
+    "text": "29432"
+  },
+  {
+    "paragraph": 76,
+    "text": "39038"
+  },
+  {
+    "paragraph": 77,
+    "text": "27252"
+  },
+  {
+    "paragraph": 78,
+    "text": "K11263"
+  },
+  {
+    "paragraph": 79,
+    "text": "bccA"
+  },
+  {
+    "paragraph": 80,
+    "text": "acetyl-CoA/propionyl-CoA carboxylase, biotin carboxylase, biotin carboxyl carrier protein"
+  },
+  {
+    "paragraph": 81,
+    "text": "4422"
+  },
+  {
+    "paragraph": 82,
+    "text": "1666"
+  },
+  {
+    "paragraph": 83,
+    "text": "3712"
+  },
+  {
+    "paragraph": 84,
+    "text": "2174"
+  },
+  {
+    "paragraph": 85,
+    "text": "K18472"
+  },
+  {
+    "paragraph": 86,
+    "text": "accD6"
+  },
+  {
+    "paragraph": 87,
+    "text": "acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit"
+  },
+  {
+    "paragraph": 88,
+    "text": "54"
+  },
+  {
+    "paragraph": 89,
+    "text": "20"
+  },
+  {
+    "paragraph": 90,
+    "text": "58"
+  },
+  {
+    "paragraph": 91,
+    "text": "12"
+  },
+  {
+    "paragraph": 92,
+    "text": "K11533"
+  },
+  {
+    "paragraph": 93,
+    "text": "fas"
+  },
+  {
+    "paragraph": 94,
+    "text": "fatty acid synthase, bacteria type"
+  },
+  {
+    "paragraph": 95,
+    "text": "264"
+  },
+  {
+    "paragraph": 96,
+    "text": "182"
+  },
+  {
+    "paragraph": 97,
+    "text": "288"
+  },
+  {
+    "paragraph": 98,
+    "text": "36"
+  },
+  {
+    "paragraph": 99,
+    "text": "K22769"
+  },
+  {
+    "paragraph": 100,
+    "text": "desA3"
+  },
+  {
+    "paragraph": 101,
+    "text": "NADPH-dependent stearoyl-CoA 9-desaturase"
+  },
+  {
+    "paragraph": 102,
+    "text": "2772"
+  },
+  {
+    "paragraph": 103,
+    "text": "742"
+  },
+  {
+    "paragraph": 104,
+    "text": "2048"
+  },
+  {
+    "paragraph": 105,
+    "text": "1204"
+  },
+  {
+    "paragraph": 106,
+    "text": "K02372"
+  },
+  {
+    "paragraph": 107,
+    "text": "fabZ"
+  },
+  {
+    "paragraph": 108,
+    "text": "3-hydroxyacyl-[acyl-carrier-protein] dehydratase"
+  },
+  {
+    "paragraph": 109,
+    "text": "3880"
+  },
+  {
+    "paragraph": 110,
+    "text": "4162"
+  },
+  {
+    "paragraph": 111,
+    "text": "4820"
+  },
+  {
+    "paragraph": 112,
+    "text": "2672"
+  },
+  {
+    "paragraph": 113,
+    "text": "K00059"
+  },
+  {
+    "paragraph": 114,
+    "text": "fabG"
+  },
+  {
+    "paragraph": 115,
+    "text": "F-type ATPase, prokaryotes and chloroplasts"
+  },
+  {
+    "paragraph": 116,
+    "text": "36610"
+  },
+  {
+    "paragraph": 117,
+    "text": "29432"
+  },
+  {
+    "paragraph": 118,
+    "text": "39038"
+  },
+  {
+    "paragraph": 119,
+    "text": "27252"
+  },
+  {
+    "paragraph": 120,
+    "text": "K10112"
+  },
+  {
+    "paragraph": 121,
+    "text": "msmX,"
+  },
+  {
+    "paragraph": 122,
+    "text": "multiple sugar transport system ATP-binding protein"
+  },
+  {
+    "paragraph": 123,
+    "text": "21508"
+  },
+  {
+    "paragraph": 124,
+    "text": "14786"
+  },
+  {
+    "paragraph": 125,
+    "text": "24666"
+  },
+  {
+    "paragraph": 126,
+    "text": "12190"
+  },
+  {
+    "paragraph": 127,
+    "text": ""
+  },
+  {
+    "paragraph": 128,
+    "text": "Table S2 The main modules of KEGG metabolism pathway and the absolute abundance."
+  },
+  {
+    "paragraph": 129,
+    "text": "Module"
+  },
+  {
+    "paragraph": 130,
+    "text": "Description"
+  },
+  {
+    "paragraph": 131,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 132,
+    "text": ""
+  },
+  {
+    "paragraph": 133,
+    "text": ""
+  },
+  {
+    "paragraph": 134,
+    "text": "R1"
+  },
+  {
+    "paragraph": 135,
+    "text": "R2"
+  },
+  {
+    "paragraph": 136,
+    "text": "R3"
+  },
+  {
+    "paragraph": 137,
+    "text": "Control"
+  },
+  {
+    "paragraph": 138,
+    "text": "M00173"
+  },
+  {
+    "paragraph": 139,
+    "text": "Reductive citrate cycle (Arnon-Buchanan cycle)"
+  },
+  {
+    "paragraph": 140,
+    "text": "375500"
+  },
+  {
+    "paragraph": 141,
+    "text": "320572"
+  },
+  {
+    "paragraph": 142,
+    "text": "414872"
+  },
+  {
+    "paragraph": 143,
+    "text": "278072"
+  },
+  {
+    "paragraph": 144,
+    "text": "M00001"
+  },
+  {
+    "paragraph": 145,
+    "text": "Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate"
+  },
+  {
+    "paragraph": 146,
+    "text": "334830"
+  },
+  {
+    "paragraph": 147,
+    "text": "299510"
+  },
+  {
+    "paragraph": 148,
+    "text": "380574"
+  },
+  {
+    "paragraph": 149,
+    "text": "249248"
+  },
+  {
+    "paragraph": 150,
+    "text": "M00009"
+  },
+  {
+    "paragraph": 151,
+    "text": "Citrate cycle (TCA cycle, Krebs cycle)"
+  },
+  {
+    "paragraph": 152,
+    "text": "277864"
+  },
+  {
+    "paragraph": 153,
+    "text": "248776"
+  },
+  {
+    "paragraph": 154,
+    "text": "305154"
+  },
+  {
+    "paragraph": 155,
+    "text": "207224"
+  },
+  {
+    "paragraph": 156,
+    "text": "M00003"
+  },
+  {
+    "paragraph": 157,
+    "text": "Gluconeogenesis, oxaloacetate => fructose-6P"
+  },
+  {
+    "paragraph": 158,
+    "text": "228864"
+  },
+  {
+    "paragraph": 159,
+    "text": "208816"
+  },
+  {
+    "paragraph": 160,
+    "text": "259034"
+  },
+  {
+    "paragraph": 161,
+    "text": "164196"
+  },
+  {
+    "paragraph": 162,
+    "text": "M00011"
+  },
+  {
+    "paragraph": 163,
+    "text": "Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate"
+  },
+  {
+    "paragraph": 164,
+    "text": "226168"
+  },
+  {
+    "paragraph": 165,
+    "text": "209080"
+  },
+  {
+    "paragraph": 166,
+    "text": "245982"
+  },
+  {
+    "paragraph": 167,
+    "text": "172700"
+  },
+  {
+    "paragraph": 168,
+    "text": "M00307"
+  },
+  {
+    "paragraph": 169,
+    "text": "Pyruvate oxidation, pyruvate => acetyl-CoA"
+  },
+  {
+    "paragraph": 170,
+    "text": "142514"
+  },
+  {
+    "paragraph": 171,
+    "text": "100776"
+  },
+  {
+    "paragraph": 172,
+    "text": "152846"
+  },
+  {
+    "paragraph": 173,
+    "text": "98474"
+  },
+  {
+    "paragraph": 174,
+    "text": "M00010"
+  },
+  {
+    "paragraph": 175,
+    "text": "Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate"
+  },
+  {
+    "paragraph": 176,
+    "text": "51696"
+  },
+  {
+    "paragraph": 177,
+    "text": "39696"
+  },
+  {
+    "paragraph": 178,
+    "text": "59172"
+  },
+  {
+    "paragraph": 179,
+    "text": "34524"
+  },
+  {
+    "paragraph": 180,
+    "text": ""
+  },
+  {
+    "paragraph": 181,
+    "text": ""
+  },
+  {
+    "paragraph": 182,
+    "text": "Table S3 Modules of oxidative phosphate pathway and the absolute abundance."
+  },
+  {
+    "paragraph": 183,
+    "text": "Module"
+  },
+  {
+    "paragraph": 184,
+    "text": "Description"
+  },
+  {
+    "paragraph": 185,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 186,
+    "text": ""
+  },
+  {
+    "paragraph": 187,
+    "text": ""
+  },
+  {
+    "paragraph": 188,
+    "text": "R1"
+  },
+  {
+    "paragraph": 189,
+    "text": "R2"
+  },
+  {
+    "paragraph": 190,
+    "text": "R3"
+  },
+  {
+    "paragraph": 191,
+    "text": "Control"
+  },
+  {
+    "paragraph": 192,
+    "text": "M00144"
+  },
+  {
+    "paragraph": 193,
+    "text": "NADH:quinone oxidoreductase, prokaryotes"
+  },
+  {
+    "paragraph": 194,
+    "text": "126936"
+  },
+  {
+    "paragraph": 195,
+    "text": "96264"
+  },
+  {
+    "paragraph": 196,
+    "text": "153630"
+  },
+  {
+    "paragraph": 197,
+    "text": "110654"
+  },
+  {
+    "paragraph": 198,
+    "text": "M00149"
+  },
+  {
+    "paragraph": 199,
+    "text": "Succinate dehydrogenase, prokaryotes"
+  },
+  {
+    "paragraph": 200,
+    "text": "28942"
+  },
+  {
+    "paragraph": 201,
+    "text": "19478"
+  },
+  {
+    "paragraph": 202,
+    "text": "28662"
+  },
+  {
+    "paragraph": 203,
+    "text": "20540"
+  },
+  {
+    "paragraph": 204,
+    "text": "M00151"
+  },
+  {
+    "paragraph": 205,
+    "text": "Cytochrome bc1 complex respiratory unit"
+  },
+  {
+    "paragraph": 206,
+    "text": "13948"
+  },
+  {
+    "paragraph": 207,
+    "text": "4702"
+  },
+  {
+    "paragraph": 208,
+    "text": "11910"
+  },
+  {
+    "paragraph": 209,
+    "text": "6580"
+  },
+  {
+    "paragraph": 210,
+    "text": "M00153"
+  },
+  {
+    "paragraph": 211,
+    "text": "Cytochrome bd ubiquinol oxidase"
+  },
+  {
+    "paragraph": 212,
+    "text": "19856"
+  },
+  {
+    "paragraph": 213,
+    "text": "15868"
+  },
+  {
+    "paragraph": 214,
+    "text": "20464"
+  },
+  {
+    "paragraph": 215,
+    "text": "16028"
+  },
+  {
+    "paragraph": 216,
+    "text": "M00154"
+  },
+  {
+    "paragraph": 217,
+    "text": "Cytochrome c oxidase"
+  },
+  {
+    "paragraph": 218,
+    "text": "14802"
+  },
+  {
+    "paragraph": 219,
+    "text": "7890"
+  },
+  {
+    "paragraph": 220,
+    "text": "15316"
+  },
+  {
+    "paragraph": 221,
+    "text": "8956"
+  },
+  {
+    "paragraph": 222,
+    "text": "M00155"
+  },
+  {
+    "paragraph": 223,
+    "text": "Cytochrome c oxidase, prokaryotes"
+  },
+  {
+    "paragraph": 224,
+    "text": "13252"
+  },
+  {
+    "paragraph": 225,
+    "text": "5262"
+  },
+  {
+    "paragraph": 226,
+    "text": "13144"
+  },
+  {
+    "paragraph": 227,
+    "text": "10016"
+  },
+  {
+    "paragraph": 228,
+    "text": "M00417"
+  },
+  {
+    "paragraph": 229,
+    "text": "Cytochrome o ubiquinol oxidase"
+  },
+  {
+    "paragraph": 230,
+    "text": "1722"
+  },
+  {
+    "paragraph": 231,
+    "text": "7162"
+  },
+  {
+    "paragraph": 232,
+    "text": "2366"
+  },
+  {
+    "paragraph": 233,
+    "text": "1808"
+  },
+  {
+    "paragraph": 234,
+    "text": "M00157"
+  },
+  {
+    "paragraph": 235,
+    "text": "F-type ATPase, prokaryotes and chloroplasts"
+  },
+  {
+    "paragraph": 236,
+    "text": "117710"
+  },
+  {
+    "paragraph": 237,
+    "text": "106886"
+  },
+  {
+    "paragraph": 238,
+    "text": "112954"
+  },
+  {
+    "paragraph": 239,
+    "text": "80412"
+  },
+  {
+    "paragraph": 240,
+    "text": "M00159"
+  },
+  {
+    "paragraph": 241,
+    "text": "V/A-type ATPase, prokaryotes"
+  },
+  {
+    "paragraph": 242,
+    "text": "99856"
+  },
+  {
+    "paragraph": 243,
+    "text": "85026"
+  },
+  {
+    "paragraph": 244,
+    "text": "122624"
+  },
+  {
+    "paragraph": 245,
+    "text": "70558"
+  },
+  {
+    "paragraph": 246,
+    "text": ""
+  },
+  {
+    "paragraph": 247,
+    "text": ""
+  },
+  {
+    "paragraph": 248,
+    "text": "Table S4 Absolute expression abundance of four modules of methanogenesis"
+  },
+  {
+    "paragraph": 249,
+    "text": "Module"
+  },
+  {
+    "paragraph": 250,
+    "text": "Substrate for methane production"
+  },
+  {
+    "paragraph": 251,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 252,
+    "text": ""
+  },
+  {
+    "paragraph": 253,
+    "text": ""
+  },
+  {
+    "paragraph": 254,
+    "text": "R1"
+  },
+  {
+    "paragraph": 255,
+    "text": "R2"
+  },
+  {
+    "paragraph": 256,
+    "text": "R3"
+  },
+  {
+    "paragraph": 257,
+    "text": "Control"
+  },
+  {
+    "paragraph": 258,
+    "text": "M00357"
+  },
+  {
+    "paragraph": 259,
+    "text": "acetate"
+  },
+  {
+    "paragraph": 260,
+    "text": "125870"
+  },
+  {
+    "paragraph": 261,
+    "text": "134598"
+  },
+  {
+    "paragraph": 262,
+    "text": "168418"
+  },
+  {
+    "paragraph": 263,
+    "text": "106528"
+  },
+  {
+    "paragraph": 264,
+    "text": "M00567"
+  },
+  {
+    "paragraph": 265,
+    "text": "H2,CO2"
+  },
+  {
+    "paragraph": 266,
+    "text": "82916"
+  },
+  {
+    "paragraph": 267,
+    "text": "108496"
+  },
+  {
+    "paragraph": 268,
+    "text": "118740"
+  },
+  {
+    "paragraph": 269,
+    "text": "85828"
+  },
+  {
+    "paragraph": 270,
+    "text": "M00563"
+  },
+  {
+    "paragraph": 271,
+    "text": "methylamine/dimethylamine/trimethylamine"
+  },
+  {
+    "paragraph": 272,
+    "text": "49850"
+  },
+  {
+    "paragraph": 273,
+    "text": "61168"
+  },
+  {
+    "paragraph": 274,
+    "text": "73658"
+  },
+  {
+    "paragraph": 275,
+    "text": "59414"
+  },
+  {
+    "paragraph": 276,
+    "text": "M00356"
+  },
+  {
+    "paragraph": 277,
+    "text": "methanol"
+  },
+  {
+    "paragraph": 278,
+    "text": "45068"
+  },
+  {
+    "paragraph": 279,
+    "text": "55980"
+  },
+  {
+    "paragraph": 280,
+    "text": "62440"
+  },
+  {
+    "paragraph": 281,
+    "text": "52862"
+  },
+  {
+    "paragraph": 282,
+    "text": ""
+  },
+  {
+    "paragraph": 283,
+    "text": ""
+  },
+  {
+    "paragraph": 284,
+    "text": ""
+  },
+  {
+    "paragraph": 285,
+    "text": ""
+  },
+  {
+    "paragraph": 286,
+    "text": "Table S5 Metabolic functional genes of methanogenesis and the relative abundance in methane metabolism pathway."
+  },
+  {
+    "paragraph": 287,
+    "text": ""
+  },
+  {
+    "paragraph": 288,
+    "text": "Pathway"
+  },
+  {
+    "paragraph": 289,
+    "text": "Enzyme"
+  },
+  {
+    "paragraph": 290,
+    "text": "Description"
+  },
+  {
+    "paragraph": 291,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 292,
+    "text": ""
+  },
+  {
+    "paragraph": 293,
+    "text": ""
+  },
+  {
+    "paragraph": 294,
+    "text": ""
+  },
+  {
+    "paragraph": 295,
+    "text": "R1"
+  },
+  {
+    "paragraph": 296,
+    "text": "R2"
+  },
+  {
+    "paragraph": 297,
+    "text": "R3"
+  },
+  {
+    "paragraph": 298,
+    "text": "Control"
+  },
+  {
+    "paragraph": 299,
+    "text": "Methylotrophic methanogenesis"
+  },
+  {
+    "paragraph": 300,
+    "text": "6.3.2.31"
+  },
+  {
+    "paragraph": 301,
+    "text": "Acid-D-amino-acid ligases (peptide synthases);"
+  },
+  {
+    "paragraph": 302,
+    "text": "7008"
+  },
+  {
+    "paragraph": 303,
+    "text": "6166"
+  },
+  {
+    "paragraph": 304,
+    "text": "6302"
+  },
+  {
+    "paragraph": 305,
+    "text": "5588"
+  },
+  {
+    "paragraph": 306,
+    "text": ""
+  },
+  {
+    "paragraph": 307,
+    "text": "2.7.8.28"
+  },
+  {
+    "paragraph": 308,
+    "text": "2-phospho-L-lactate transferase"
+  },
+  {
+    "paragraph": 309,
+    "text": "4968"
+  },
+  {
+    "paragraph": 310,
+    "text": "6372"
+  },
+  {
+    "paragraph": 311,
+    "text": "5460"
+  },
+  {
+    "paragraph": 312,
+    "text": "5012"
+  },
+  {
+    "paragraph": 313,
+    "text": ""
+  },
+  {
+    "paragraph": 314,
+    "text": "4.3.1.32"
+  },
+  {
+    "paragraph": 315,
+    "text": "7,8-didemethyl-8-hydroxy-5-deazariboflavin synthase"
+  },
+  {
+    "paragraph": 316,
+    "text": "1858"
+  },
+  {
+    "paragraph": 317,
+    "text": "2586"
+  },
+  {
+    "paragraph": 318,
+    "text": "2934"
+  },
+  {
+    "paragraph": 319,
+    "text": "1878"
+  },
+  {
+    "paragraph": 320,
+    "text": ""
+  },
+  {
+    "paragraph": 321,
+    "text": "2.5.1.147"
+  },
+  {
+    "paragraph": 322,
+    "text": "5-amino-6-(D-ribitylamino)uracil---L-tyrosine 4-hydroxyphenyl transferase"
+  },
+  {
+    "paragraph": 323,
+    "text": "2440"
+  },
+  {
+    "paragraph": 324,
+    "text": "3372"
+  },
+  {
+    "paragraph": 325,
+    "text": "3670"
+  },
+  {
+    "paragraph": 326,
+    "text": "2822"
+  },
+  {
+    "paragraph": 327,
+    "text": "Acetotrophic methanogenesis"
+  },
+  {
+    "paragraph": 328,
+    "text": "1.8.7.3"
+  },
+  {
+    "paragraph": 329,
+    "text": "ferredoxin:CoB-CoM heterodisulfide reductase"
+  },
+  {
+    "paragraph": 330,
+    "text": "24876"
+  },
+  {
+    "paragraph": 331,
+    "text": "30592"
+  },
+  {
+    "paragraph": 332,
+    "text": "31770"
+  },
+  {
+    "paragraph": 333,
+    "text": "27982"
+  },
+  {
+    "paragraph": 334,
+    "text": ""
+  },
+  {
+    "paragraph": 335,
+    "text": "1.8.98.1"
+  },
+  {
+    "paragraph": 336,
+    "text": "dihydromethanophenazine:CoB-CoM heterodisulfide reductase"
+  },
+  {
+    "paragraph": 337,
+    "text": "1498"
+  },
+  {
+    "paragraph": 338,
+    "text": "2036"
+  },
+  {
+    "paragraph": 339,
+    "text": "3076"
+  },
+  {
+    "paragraph": 340,
+    "text": "2122"
+  },
+  {
+    "paragraph": 341,
+    "text": ""
+  },
+  {
+    "paragraph": 342,
+    "text": "1.8.98.4"
+  },
+  {
+    "paragraph": 343,
+    "text": "coenzyme F420:CoB-CoM heterodisulfide,ferredoxin reductase"
+  },
+  {
+    "paragraph": 344,
+    "text": "24782"
+  },
+  {
+    "paragraph": 345,
+    "text": "30444"
+  },
+  {
+    "paragraph": 346,
+    "text": "31558"
+  },
+  {
+    "paragraph": 347,
+    "text": "27766"
+  },
+  {
+    "paragraph": 348,
+    "text": ""
+  },
+  {
+    "paragraph": 349,
+    "text": "1.8.98.5"
+  },
+  {
+    "paragraph": 350,
+    "text": "H2:CoB-CoM heterodisulfide,ferredoxin reductase"
+  },
+  {
+    "paragraph": 351,
+    "text": "27384"
+  },
+  {
+    "paragraph": 352,
+    "text": "33582"
+  },
+  {
+    "paragraph": 353,
+    "text": "37118"
+  },
+  {
+    "paragraph": 354,
+    "text": "34384"
+  },
+  {
+    "paragraph": 355,
+    "text": ""
+  },
+  {
+    "paragraph": 356,
+    "text": "1.8.98.6"
+  },
+  {
+    "paragraph": 357,
+    "text": "formate:CoB-CoM heterodisulfide,ferredoxin reductase"
+  },
+  {
+    "paragraph": 358,
+    "text": "34510"
+  },
+  {
+    "paragraph": 359,
+    "text": "42696"
+  },
+  {
+    "paragraph": 360,
+    "text": "44278"
+  },
+  {
+    "paragraph": 361,
+    "text": "39930"
+  },
+  {
+    "paragraph": 362,
+    "text": ""
+  },
+  {
+    "paragraph": 363,
+    "text": "2.8.4.1"
+  },
+  {
+    "paragraph": 364,
+    "text": "coenzyme-B sulfoethylthiotransferase"
+  },
+  {
+    "paragraph": 365,
+    "text": "6430"
+  },
+  {
+    "paragraph": 366,
+    "text": "9092"
+  },
+  {
+    "paragraph": 367,
+    "text": "9752"
+  },
+  {
+    "paragraph": 368,
+    "text": "4650"
+  },
+  {
+    "paragraph": 369,
+    "text": ""
+  },
+  {
+    "paragraph": 370,
+    "text": "2.1.1.86"
+  },
+  {
+    "paragraph": 371,
+    "text": "tetrahydromethanopterin S-methyltransferase"
+  },
+  {
+    "paragraph": 372,
+    "text": "7500"
+  },
+  {
+    "paragraph": 373,
+    "text": "10422"
+  },
+  {
+    "paragraph": 374,
+    "text": "12288"
+  },
+  {
+    "paragraph": 375,
+    "text": "7454"
+  },
+  {
+    "paragraph": 376,
+    "text": ""
+  },
+  {
+    "paragraph": 377,
+    "text": "Continued table S5"
+  },
+  {
+    "paragraph": 378,
+    "text": ""
+  },
+  {
+    "paragraph": 379,
+    "text": "Pathway"
+  },
+  {
+    "paragraph": 380,
+    "text": "Enzyme"
+  },
+  {
+    "paragraph": 381,
+    "text": "Description"
+  },
+  {
+    "paragraph": 382,
+    "text": "Absulute abundance of related enzymes"
+  },
+  {
+    "paragraph": 383,
+    "text": "(reads number)"
+  },
+  {
+    "paragraph": 384,
+    "text": ""
+  },
+  {
+    "paragraph": 385,
+    "text": ""
+  },
+  {
+    "paragraph": 386,
+    "text": ""
+  },
+  {
+    "paragraph": 387,
+    "text": "R1"
+  },
+  {
+    "paragraph": 388,
+    "text": "R2"
+  },
+  {
+    "paragraph": 389,
+    "text": "R3"
+  },
+  {
+    "paragraph": 390,
+    "text": "Control"
+  },
+  {
+    "paragraph": 391,
+    "text": "Hydrogenotrophic methanogenesis"
+  },
+  {
+    "paragraph": 392,
+    "text": "2.3.1.101"
+  },
+  {
+    "paragraph": 393,
+    "text": "formylmethanofuran---tetrahydromethanopterin N-formyltransferase"
+  },
+  {
+    "paragraph": 394,
+    "text": "1928"
+  },
+  {
+    "paragraph": 395,
+    "text": "2630"
+  },
+  {
+    "paragraph": 396,
+    "text": "2842"
+  },
+  {
+    "paragraph": 397,
+    "text": "1482"
+  },
+  {
+    "paragraph": 398,
+    "text": ""
+  },
+  {
+    "paragraph": 399,
+    "text": "3.5.4.27"
+  },
+  {
+    "paragraph": 400,
+    "text": "methenyltetrahydromethanopterin cyclohydrolase"
+  },
+  {
+    "paragraph": 401,
+    "text": "1694"
+  },
+  {
+    "paragraph": 402,
+    "text": "2848"
+  },
+  {
+    "paragraph": 403,
+    "text": "2706"
+  },
+  {
+    "paragraph": 404,
+    "text": "1308"
+  },
+  {
+    "paragraph": 405,
+    "text": ""
+  },
+  {
+    "paragraph": 406,
+    "text": "1.5.98.1"
+  },
+  {
+    "paragraph": 407,
+    "text": "methylenetetrahydromethanopterin dehydrogenase"
+  },
+  {
+    "paragraph": 408,
+    "text": "1642"
+  },
+  {
+    "paragraph": 409,
+    "text": "2354"
+  },
+  {
+    "paragraph": 410,
+    "text": "2492"
+  },
+  {
+    "paragraph": 411,
+    "text": "1224"
+  },
+  {
+    "paragraph": 412,
+    "text": ""
+  },
+  {
+    "paragraph": 413,
+    "text": "1.5.98.2"
+  },
+  {
+    "paragraph": 414,
+    "text": "5,10-methylenetetrahydromethanopterin reductase"
+  },
+  {
+    "paragraph": 415,
+    "text": "4270"
+  },
+  {
+    "paragraph": 416,
+    "text": "5526"
+  },
+  {
+    "paragraph": 417,
+    "text": "3828"
+  },
+  {
+    "paragraph": 418,
+    "text": "2622"
+  },
+  {
+    "paragraph": 419,
+    "text": ""
+  },
+  {
+    "paragraph": 420,
+    "text": "1.2.7.12"
+  },
+  {
+    "paragraph": 421,
+    "text": "formylmethanofuran dehydrogenase"
+  },
+  {
+    "paragraph": 422,
+    "text": "16896"
+  },
+  {
+    "paragraph": 423,
+    "text": "22566"
+  },
+  {
+    "paragraph": 424,
+    "text": "25008"
+  },
+  {
+    "paragraph": 425,
+    "text": "15112"
+  },
+  {
+    "paragraph": 426,
+    "text": ""
+  },
+  {
+    "paragraph": 427,
+    "text": "1.12.98.1"
+  },
+  {
+    "paragraph": 428,
+    "text": "coenzyme F420 hydrogenase"
+  },
+  {
+    "paragraph": 429,
+    "text": "8550"
+  },
+  {
+    "paragraph": 430,
+    "text": "10326"
+  },
+  {
+    "paragraph": 431,
+    "text": "7938"
+  },
+  {
+    "paragraph": 432,
+    "text": "7556"
+  },
+  {
+    "paragraph": 433,
+    "text": "Shared"
+  },
+  {
+    "paragraph": 434,
+    "text": "2.3.1.169"
+  },
+  {
+    "paragraph": 435,
+    "text": "CO-methylating acetyl-CoA synthase"
+  },
+  {
+    "paragraph": 436,
+    "text": "3560"
+  },
+  {
+    "paragraph": 437,
+    "text": "5244"
+  },
+  {
+    "paragraph": 438,
+    "text": "6498"
+  },
+  {
+    "paragraph": 439,
+    "text": "3178"
+  },
+  {
+    "paragraph": 440,
+    "text": ""
+  },
+  {
+    "paragraph": 441,
+    "text": "2.7.2.1"
+  },
+  {
+    "paragraph": 442,
+    "text": "acetate kinase"
+  },
+  {
+    "paragraph": 443,
+    "text": "22966"
+  },
+  {
+    "paragraph": 444,
+    "text": "18906"
+  },
+  {
+    "paragraph": 445,
+    "text": "26514"
+  },
+  {
+    "paragraph": 446,
+    "text": "13744"
+  },
+  {
+    "paragraph": 447,
+    "text": ""
+  },
+  {
+    "paragraph": 448,
+    "text": "2.3.1.8"
+  },
+  {
+    "paragraph": 449,
+    "text": "phosphate acetyltransferase"
+  },
+  {
+    "paragraph": 450,
+    "text": "16444"
+  },
+  {
+    "paragraph": 451,
+    "text": "11066"
+  },
+  {
+    "paragraph": 452,
+    "text": "17574"
+  },
+  {
+    "paragraph": 453,
+    "text": "9092"
+  },
+  {
+    "paragraph": 454,
+    "text": ""
+  },
+  {
+    "paragraph": 455,
+    "text": "6.2.1.1"
+  },
+  {
+    "paragraph": 456,
+    "text": "acetate---CoA ligase"
+  },
+  {
+    "paragraph": 457,
+    "text": "36112"
+  },
+  {
+    "paragraph": 458,
+    "text": "33266"
+  },
+  {
+    "paragraph": 459,
+    "text": "44010"
+  },
+  {
+    "paragraph": 460,
+    "text": "22578"
+  },
+  {
+    "paragraph": 461,
+    "text": ""
+  },
+  {
+    "paragraph": 462,
+    "text": "2.1.1.246"
+  },
+  {
+    "paragraph": 463,
+    "text": "[methyl-Co(III) methanol-specific corrinoid protein]---coenzyme M methyltransferase"
+  },
+  {
+    "paragraph": 464,
+    "text": "330"
+  },
+  {
+    "paragraph": 465,
+    "text": "136"
+  },
+  {
+    "paragraph": 466,
+    "text": "266"
+  },
+  {
+    "paragraph": 467,
+    "text": "580"
+  },
+  {
+    "paragraph": 468,
+    "text": "Coenzyme F420 synthesis"
+  },
+  {
+    "paragraph": 469,
+    "text": "2.1.1.90"
+  },
+  {
+    "paragraph": 470,
+    "text": "methanol---corrinoid protein Co-methyltransferase"
+  },
+  {
+    "paragraph": 471,
+    "text": "60"
+  },
+  {
+    "paragraph": 472,
+    "text": "86"
+  },
+  {
+    "paragraph": 473,
+    "text": "82"
+  },
+  {
+    "paragraph": 474,
+    "text": "120"
+  },
+  {
+    "paragraph": 475,
+    "text": ""
+  },
+  {
+    "paragraph": 476,
+    "text": "2.1.1.247"
+  },
+  {
+    "paragraph": 477,
+    "text": "[methyl-Co(III) methylamine-specific corrinoid protein]---coenzyme M methyltransferase"
+  },
+  {
+    "paragraph": 478,
+    "text": "128"
+  },
+  {
+    "paragraph": 479,
+    "text": "54"
+  },
+  {
+    "paragraph": 480,
+    "text": "126"
+  },
+  {
+    "paragraph": 481,
+    "text": "136"
+  },
+  {
+    "paragraph": 482,
+    "text": ""
+  },
+  {
+    "paragraph": 483,
+    "text": "2.1.1.250"
+  },
+  {
+    "paragraph": 484,
+    "text": "trimethylamine---corrinoid protein Co-methyltransferase"
+  },
+  {
+    "paragraph": 485,
+    "text": "2876"
+  },
+  {
+    "paragraph": 486,
+    "text": "3252"
+  },
+  {
+    "paragraph": 487,
+    "text": "7392"
+  },
+  {
+    "paragraph": 488,
+    "text": "5304"
+  },
+  {
+    "paragraph": 489,
+    "text": ""
+  },
+  {
+    "paragraph": 490,
+    "text": "2.1.1.248"
+  },
+  {
+    "paragraph": 491,
+    "text": "methylamine---corrinoid protein Co-methyltransferase"
+  },
+  {
+    "paragraph": 492,
+    "text": "880"
+  },
+  {
+    "paragraph": 493,
+    "text": "938"
+  },
+  {
+    "paragraph": 494,
+    "text": "2266"
+  },
+  {
+    "paragraph": 495,
+    "text": "498"
+  },
+  {
+    "paragraph": 496,
+    "text": ""
+  },
+  {
+    "paragraph": 497,
+    "text": "2.1.1.249"
+  },
+  {
+    "paragraph": 498,
+    "text": "dimethylamine---corrinoid protein Co-methyltransferase"
+  },
+  {
+    "paragraph": 499,
+    "text": "710"
+  },
+  {
+    "paragraph": 500,
+    "text": "628"
+  },
+  {
+    "paragraph": 501,
+    "text": "926"
+  },
+  {
+    "paragraph": 502,
+    "text": "794"
+  },
+  {
+    "paragraph": 503,
+    "text": ""
+  },
+  {
+    "paragraph": 504,
+    "text": "Table S6 The expression of enzymes related to organic matter metabolic processes."
+  },
+  {
+    "paragraph": 505,
+    "text": "Pathway"
+  },
+  {
+    "paragraph": 506,
+    "text": "Enzyme"
+  },
+  {
+    "paragraph": 507,
+    "text": "Symbol"
+  },
+  {
+    "paragraph": 508,
+    "text": "Description"
+  },
+  {
+    "paragraph": 509,
+    "text": "Absolute abundance (reads number)"
+  },
+  {
+    "paragraph": 510,
+    "text": ""
+  },
+  {
+    "paragraph": 511,
+    "text": ""
+  },
+  {
+    "paragraph": 512,
+    "text": ""
+  },
+  {
+    "paragraph": 513,
+    "text": ""
+  },
+  {
+    "paragraph": 514,
+    "text": "R1"
+  },
+  {
+    "paragraph": 515,
+    "text": "R2"
+  },
+  {
+    "paragraph": 516,
+    "text": "R3"
+  },
+  {
+    "paragraph": 517,
+    "text": "Control"
+  },
+  {
+    "paragraph": 518,
+    "text": "TCA cycle"
+  },
+  {
+    "paragraph": 519,
+    "text": "K01681"
+  },
+  {
+    "paragraph": 520,
+    "text": "acnB"
+  },
+  {
+    "paragraph": 521,
+    "text": "aconitate hydratase"
+  },
+  {
+    "paragraph": 522,
+    "text": "18282"
+  },
+  {
+    "paragraph": 523,
+    "text": "13754"
+  },
+  {
+    "paragraph": 524,
+    "text": "21070"
+  },
+  {
+    "paragraph": 525,
+    "text": "12378"
+  },
+  {
+    "paragraph": 526,
+    "text": ""
+  },
+  {
+    "paragraph": 527,
+    "text": "K15230"
+  },
+  {
+    "paragraph": 528,
+    "text": "gltA"
+  },
+  {
+    "paragraph": 529,
+    "text": " ATP-citrate lyase alpha-subunit "
+  },
+  {
+    "paragraph": 530,
+    "text": "1094"
+  },
+  {
+    "paragraph": 531,
+    "text": "1864"
+  },
+  {
+    "paragraph": 532,
+    "text": "2404"
+  },
+  {
+    "paragraph": 533,
+    "text": "958"
+  },
+  {
+    "paragraph": 534,
+    "text": ""
+  },
+  {
+    "paragraph": 535,
+    "text": "K00031"
+  },
+  {
+    "paragraph": 536,
+    "text": "icd"
+  },
+  {
+    "paragraph": 537,
+    "text": " isocitrate dehydrogenase "
+  },
+  {
+    "paragraph": 538,
+    "text": "10186"
+  },
+  {
+    "paragraph": 539,
+    "text": "10158"
+  },
+  {
+    "paragraph": 540,
+    "text": "12872"
+  },
+  {
+    "paragraph": 541,
+    "text": "8634"
+  },
+  {
+    "paragraph": 542,
+    "text": ""
+  },
+  {
+    "paragraph": 543,
+    "text": "K00658"
+  },
+  {
+    "paragraph": 544,
+    "text": "korABCD"
+  },
+  {
+    "paragraph": 545,
+    "text": " 2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) "
+  },
+  {
+    "paragraph": 546,
+    "text": "8814"
+  },
+  {
+    "paragraph": 547,
+    "text": "5858"
+  },
+  {
+    "paragraph": 548,
+    "text": "9052"
+  },
+  {
+    "paragraph": 549,
+    "text": "6396"
+  },
+  {
+    "paragraph": 550,
+    "text": ""
+  },
+  {
+    "paragraph": 551,
+    "text": "K01902"
+  },
+  {
+    "paragraph": 552,
+    "text": "sucD"
+  },
+  {
+    "paragraph": 553,
+    "text": " succinyl-CoA synthetase alpha subunit"
+  },
+  {
+    "paragraph": 554,
+    "text": "14740"
+  },
+  {
+    "paragraph": 555,
+    "text": "13766"
+  },
+  {
+    "paragraph": 556,
+    "text": "11876"
+  },
+  {
+    "paragraph": 557,
+    "text": "9604"
+  },
+  {
+    "paragraph": 558,
+    "text": ""
+  },
+  {
+    "paragraph": 559,
+    "text": "K01903"
+  },
+  {
+    "paragraph": 560,
+    "text": "sucC"
+  },
+  {
+    "paragraph": 561,
+    "text": " succinyl-CoA synthetase beta subunit "
+  },
+  {
+    "paragraph": 562,
+    "text": "18446"
+  },
+  {
+    "paragraph": 563,
+    "text": "17574"
+  },
+  {
+    "paragraph": 564,
+    "text": "15262"
+  },
+  {
+    "paragraph": 565,
+    "text": "12754"
+  },
+  {
+    "paragraph": 566,
+    "text": ""
+  },
+  {
+    "paragraph": 567,
+    "text": "K00239"
+  },
+  {
+    "paragraph": 568,
+    "text": "sdhA"
+  },
+  {
+    "paragraph": 569,
+    "text": " succinate dehydrogenase / fumarate reductase, flavoprotein subunit "
+  },
+  {
+    "paragraph": 570,
+    "text": "14350"
+  },
+  {
+    "paragraph": 571,
+    "text": "8258"
+  },
+  {
+    "paragraph": 572,
+    "text": "13068"
+  },
+  {
+    "paragraph": 573,
+    "text": "9592"
+  },
+  {
+    "paragraph": 574,
+    "text": ""
+  },
+  {
+    "paragraph": 575,
+    "text": "K00240"
+  },
+  {
+    "paragraph": 576,
+    "text": "sdhB"
+  },
+  {
+    "paragraph": 577,
+    "text": " succinate dehydrogenase / fumarate reductase, iron-sulfur subunit "
+  },
+  {
+    "paragraph": 578,
+    "text": "7990"
+  },
+  {
+    "paragraph": 579,
+    "text": "6266"
+  },
+  {
+    "paragraph": 580,
+    "text": "8384"
+  },
+  {
+    "paragraph": 581,
+    "text": "6044"
+  },
+  {
+    "paragraph": 582,
+    "text": ""
+  },
+  {
+    "paragraph": 583,
+    "text": "K00241"
+  },
+  {
+    "paragraph": 584,
+    "text": "sdhC"
+  },
+  {
+    "paragraph": 585,
+    "text": " succinate dehydrogenase / fumarate reductase, cytochrome b subunit"
+  },
+  {
+    "paragraph": 586,
+    "text": "6468"
+  },
+  {
+    "paragraph": 587,
+    "text": "4788"
+  },
+  {
+    "paragraph": 588,
+    "text": "6556"
+  },
+  {
+    "paragraph": 589,
+    "text": "4388"
+  },
+  {
+    "paragraph": 590,
+    "text": ""
+  },
+  {
+    "paragraph": 591,
+    "text": "K01678"
+  },
+  {
+    "paragraph": 592,
+    "text": "fumAB"
+  },
+  {
+    "paragraph": 593,
+    "text": " fumarate hydratase subunit beta "
+  },
+  {
+    "paragraph": 594,
+    "text": "4990"
+  },
+  {
+    "paragraph": 595,
+    "text": "4162"
+  },
+  {
+    "paragraph": 596,
+    "text": "6822"
+  },
+  {
+    "paragraph": 597,
+    "text": "2972"
+  },
+  {
+    "paragraph": 598,
+    "text": ""
+  },
+  {
+    "paragraph": 599,
+    "text": "K01676"
+  },
+  {
+    "paragraph": 600,
+    "text": "fumA"
+  },
+  {
+    "paragraph": 601,
+    "text": " fumarate hydratase, class I "
+  },
+  {
+    "paragraph": 602,
+    "text": "3380"
+  },
+  {
+    "paragraph": 603,
+    "text": "5924"
+  },
+  {
+    "paragraph": 604,
+    "text": "6026"
+  },
+  {
+    "paragraph": 605,
+    "text": "5340"
+  },
+  {
+    "paragraph": 606,
+    "text": ""
+  },
+  {
+    "paragraph": 607,
+    "text": "K01679"
+  },
+  {
+    "paragraph": 608,
+    "text": "fumB"
+  },
+  {
+    "paragraph": 609,
+    "text": " fumarate hydratase, class II "
+  },
+  {
+    "paragraph": 610,
+    "text": "8828"
+  },
+  {
+    "paragraph": 611,
+    "text": "4226"
+  },
+  {
+    "paragraph": 612,
+    "text": "8066"
+  },
+  {
+    "paragraph": 613,
+    "text": "5644"
+  },
+  {
+    "paragraph": 614,
+    "text": ""
+  },
+  {
+    "paragraph": 615,
+    "text": "K00024"
+  },
+  {
+    "paragraph": 616,
+    "text": "mdh"
+  },
+  {
+    "paragraph": 617,
+    "text": " malate dehydrogenase"
+  },
+  {
+    "paragraph": 618,
+    "text": "8588"
+  },
+  {
+    "paragraph": 619,
+    "text": "7676"
+  },
+  {
+    "paragraph": 620,
+    "text": "9202"
+  },
+  {
+    "paragraph": 621,
+    "text": "6492"
+  },
+  {
+    "paragraph": 622,
+    "text": "Glycolysis"
+  },
+  {
+    "paragraph": 623,
+    "text": "K00845"
+  },
+  {
+    "paragraph": 624,
+    "text": "glk"
+  },
+  {
+    "paragraph": 625,
+    "text": " glucokinase "
+  },
+  {
+    "paragraph": 626,
+    "text": "31688"
+  },
+  {
+    "paragraph": 627,
+    "text": "24374"
+  },
+  {
+    "paragraph": 628,
+    "text": "37302"
+  },
+  {
+    "paragraph": 629,
+    "text": "21948"
+  },
+  {
+    "paragraph": 630,
+    "text": ""
+  },
+  {
+    "paragraph": 631,
+    "text": "K01810"
+  },
+  {
+    "paragraph": 632,
+    "text": "pgi"
+  },
+  {
+    "paragraph": 633,
+    "text": " glucose-6-phosphate isomerase "
+  },
+  {
+    "paragraph": 634,
+    "text": "20338"
+  },
+  {
+    "paragraph": 635,
+    "text": "15868"
+  },
+  {
+    "paragraph": 636,
+    "text": "22578"
+  },
+  {
+    "paragraph": 637,
+    "text": "13148"
+  },
+  {
+    "paragraph": 638,
+    "text": ""
+  },
+  {
+    "paragraph": 639,
+    "text": "K21071"
+  },
+  {
+    "paragraph": 640,
+    "text": "pfk"
+  },
+  {
+    "paragraph": 641,
+    "text": " ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase "
+  },
+  {
+    "paragraph": 642,
+    "text": "18964"
+  },
+  {
+    "paragraph": 643,
+    "text": "21048"
+  },
+  {
+    "paragraph": 644,
+    "text": "27832"
+  },
+  {
+    "paragraph": 645,
+    "text": "16342"
+  },
+  {
+    "paragraph": 646,
+    "text": ""
+  },
+  {
+    "paragraph": 647,
+    "text": "K11645"
+  },
+  {
+    "paragraph": 648,
+    "text": "fbaB"
+  },
+  {
+    "paragraph": 649,
+    "text": " fructose-bisphosphate aldolase, class I "
+  },
+  {
+    "paragraph": 650,
+    "text": "3182"
+  },
+  {
+    "paragraph": 651,
+    "text": "4070"
+  },
+  {
+    "paragraph": 652,
+    "text": "5366"
+  },
+  {
+    "paragraph": 653,
+    "text": "2932"
+  },
+  {
+    "paragraph": 654,
+    "text": ""
+  },
+  {
+    "paragraph": 655,
+    "text": "K01803"
+  },
+  {
+    "paragraph": 656,
+    "text": "tpi"
+  },
+  {
+    "paragraph": 657,
+    "text": " triosephosphate isomerase (TIM) "
+  },
+  {
+    "paragraph": 658,
+    "text": "18688"
+  },
+  {
+    "paragraph": 659,
+    "text": "18754"
+  },
+  {
+    "paragraph": 660,
+    "text": "20530"
+  },
+  {
+    "paragraph": 661,
+    "text": "14662"
+  },
+  {
+    "paragraph": 662,
+    "text": ""
+  },
+  {
+    "paragraph": 663,
+    "text": "K00134"
+  },
+  {
+    "paragraph": 664,
+    "text": "gap"
+  },
+  {
+    "paragraph": 665,
+    "text": " glyceraldehyde 3-phosphate dehydrogenase "
+  },
+  {
+    "paragraph": 666,
+    "text": "32238"
+  },
+  {
+    "paragraph": 667,
+    "text": "28670"
+  },
+  {
+    "paragraph": 668,
+    "text": "31556"
+  },
+  {
+    "paragraph": 669,
+    "text": "20438"
+  },
+  {
+    "paragraph": 670,
+    "text": ""
+  },
+  {
+    "paragraph": 671,
+    "text": "K00927"
+  },
+  {
+    "paragraph": 672,
+    "text": "pgk"
+  },
+  {
+    "paragraph": 673,
+    "text": " phosphoglycerate kinase "
+  },
+  {
+    "paragraph": 674,
+    "text": "31486"
+  },
+  {
+    "paragraph": 675,
+    "text": "24576"
+  },
+  {
+    "paragraph": 676,
+    "text": "33272"
+  },
+  {
+    "paragraph": 677,
+    "text": "20758"
+  },
+  {
+    "paragraph": 678,
+    "text": ""
+  },
+  {
+    "paragraph": 679,
+    "text": "K15633"
+  },
+  {
+    "paragraph": 680,
+    "text": "gpm"
+  },
+  {
+    "paragraph": 681,
+    "text": " 2,3-bisphosphoglycerate-independent phosphoglycerate mutase "
+  },
+  {
+    "paragraph": 682,
+    "text": "14578"
+  },
+  {
+    "paragraph": 683,
+    "text": "16164"
+  },
+  {
+    "paragraph": 684,
+    "text": "22080"
+  },
+  {
+    "paragraph": 685,
+    "text": "14242"
+  },
+  {
+    "paragraph": 686,
+    "text": ""
+  },
+  {
+    "paragraph": 687,
+    "text": "K01689"
+  },
+  {
+    "paragraph": 688,
+    "text": "ENO"
+  },
+  {
+    "paragraph": 689,
+    "text": " enolase "
+  },
+  {
+    "paragraph": 690,
+    "text": "29130"
+  },
+  {
+    "paragraph": 691,
+    "text": "24626"
+  },
+  {
+    "paragraph": 692,
+    "text": "33418"
+  },
+  {
+    "paragraph": 693,
+    "text": "22522"
+  },
+  {
+    "paragraph": 694,
+    "text": ""
+  },
+  {
+    "paragraph": 695,
+    "text": "K00873"
+  },
+  {
+    "paragraph": 696,
+    "text": "pyk"
+  },
+  {
+    "paragraph": 697,
+    "text": " pyruvate kinase "
+  },
+  {
+    "paragraph": 698,
+    "text": "19984"
+  },
+  {
+    "paragraph": 699,
+    "text": "19754"
+  },
+  {
+    "paragraph": 700,
+    "text": "22398"
+  },
+  {
+    "paragraph": 701,
+    "text": "17266"
+  },
+  {
+    "paragraph": 702,
+    "text": ""
+  },
+  {
+    "paragraph": 703,
+    "text": ""
+  },
+  {
+    "paragraph": 704,
+    "text": "Continued table S6"
+  },
+  {
+    "paragraph": 705,
+    "text": "Butanoate metabolism"
+  },
+  {
+    "paragraph": 706,
+    "text": "K01034"
+  },
+  {
+    "paragraph": 707,
+    "text": "atoA"
+  },
+  {
+    "paragraph": 708,
+    "text": " acetate CoA/acetoacetate CoA-transferase alpha subunit "
+  },
+  {
+    "paragraph": 709,
+    "text": "5208"
+  },
+  {
+    "paragraph": 710,
+    "text": "5444"
+  },
+  {
+    "paragraph": 711,
+    "text": "4326"
+  },
+  {
+    "paragraph": 712,
+    "text": "2714"
+  },
+  {
+    "paragraph": 713,
+    "text": ""
+  },
+  {
+    "paragraph": 714,
+    "text": "K01035"
+  },
+  {
+    "paragraph": 715,
+    "text": "atoD"
+  },
+  {
+    "paragraph": 716,
+    "text": " acetate CoA/acetoacetate CoA-transferase beta subunit "
+  },
+  {
+    "paragraph": 717,
+    "text": "4554"
+  },
+  {
+    "paragraph": 718,
+    "text": "4922"
+  },
+  {
+    "paragraph": 719,
+    "text": "3672"
+  },
+  {
+    "paragraph": 720,
+    "text": "2476"
+  },
+  {
+    "paragraph": 721,
+    "text": ""
+  },
+  {
+    "paragraph": 722,
+    "text": "K01692"
+  },
+  {
+    "paragraph": 723,
+    "text": "paaF"
+  },
+  {
+    "paragraph": 724,
+    "text": " enoyl-CoA hydratase "
+  },
+  {
+    "paragraph": 725,
+    "text": "898"
+  },
+  {
+    "paragraph": 726,
+    "text": "968"
+  },
+  {
+    "paragraph": 727,
+    "text": "1574"
+  },
+  {
+    "paragraph": 728,
+    "text": "2332"
+  },
+  {
+    "paragraph": 729,
+    "text": ""
+  },
+  {
+    "paragraph": 730,
+    "text": "K01782"
+  },
+  {
+    "paragraph": 731,
+    "text": "fad"
+  },
+  {
+    "paragraph": 732,
+    "text": " 3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase"
+  },
+  {
+    "paragraph": 733,
+    "text": "732"
+  },
+  {
+    "paragraph": 734,
+    "text": "992"
+  },
+  {
+    "paragraph": 735,
+    "text": "1688"
+  },
+  {
+    "paragraph": 736,
+    "text": "1610"
+  },
+  {
+    "paragraph": 737,
+    "text": ""
+  },
+  {
+    "paragraph": 738,
+    "text": "K00626"
+  },
+  {
+    "paragraph": 739,
+    "text": "ACAT"
+  },
+  {
+    "paragraph": 740,
+    "text": " acetyl-CoA C-acetyltransferase"
+  },
+  {
+    "paragraph": 741,
+    "text": "25140"
+  },
+  {
+    "paragraph": 742,
+    "text": "24526"
+  },
+  {
+    "paragraph": 743,
+    "text": "31840"
+  },
+  {
+    "paragraph": 744,
+    "text": "25660"
+  },
+  {
+    "paragraph": 745,
+    "text": "Propanoate metabolism"
+  },
+  {
+    "paragraph": 746,
+    "text": "K01905"
+  },
+  {
+    "paragraph": 747,
+    "text": "acdAB"
+  },
+  {
+    "paragraph": 748,
+    "text": " acetate---CoA ligase (ADP-forming) subunit alpha "
+  },
+  {
+    "paragraph": 749,
+    "text": "10852"
+  },
+  {
+    "paragraph": 750,
+    "text": "13640"
+  },
+  {
+    "paragraph": 751,
+    "text": "14100"
+  },
+  {
+    "paragraph": 752,
+    "text": "12742"
+  },
+  {
+    "paragraph": 753,
+    "text": ""
+  },
+  {
+    "paragraph": 754,
+    "text": "K01966"
+  },
+  {
+    "paragraph": 755,
+    "text": "pccB"
+  },
+  {
+    "paragraph": 756,
+    "text": " propionyl-CoA carboxylase beta chain "
+  },
+  {
+    "paragraph": 757,
+    "text": "7934"
+  },
+  {
+    "paragraph": 758,
+    "text": "2804"
+  },
+  {
+    "paragraph": 759,
+    "text": "6606"
+  },
+  {
+    "paragraph": 760,
+    "text": "3954"
+  },
+  {
+    "paragraph": 761,
+    "text": ""
+  },
+  {
+    "paragraph": 762,
+    "text": "K05606"
+  },
+  {
+    "paragraph": 763,
+    "text": "MCEE"
+  },
+  {
+    "paragraph": 764,
+    "text": " methylmalonyl-CoA/ethylmalonyl-CoA epimerase "
+  },
+  {
+    "paragraph": 765,
+    "text": "5492"
+  },
+  {
+    "paragraph": 766,
+    "text": "6308"
+  },
+  {
+    "paragraph": 767,
+    "text": "5916"
+  },
+  {
+    "paragraph": 768,
+    "text": "5088"
+  },
+  {
+    "paragraph": 769,
+    "text": ""
+  },
+  {
+    "paragraph": 770,
+    "text": "K01847"
+  },
+  {
+    "paragraph": 771,
+    "text": "MUT"
+  },
+  {
+    "paragraph": 772,
+    "text": " methylmalonyl-CoA mutase"
+  },
+  {
+    "paragraph": 773,
+    "text": "12136"
+  },
+  {
+    "paragraph": 774,
+    "text": "14576"
+  },
+  {
+    "paragraph": 775,
+    "text": "14764"
+  },
+  {
+    "paragraph": 776,
+    "text": "9146"
+  },
+  {
+    "paragraph": 777,
+    "text": "Pyruvate oxidation"
+  },
+  {
+    "paragraph": 778,
+    "text": "K00169"
+  },
+  {
+    "paragraph": 779,
+    "text": "porA"
+  },
+  {
+    "paragraph": 780,
+    "text": " pyruvate ferredoxin oxidoreductase alpha subunit "
+  },
+  {
+    "paragraph": 781,
+    "text": "11154"
+  },
+  {
+    "paragraph": 782,
+    "text": "9010"
+  },
+  {
+    "paragraph": 783,
+    "text": "12370"
+  },
+  {
+    "paragraph": 784,
+    "text": "8090"
+  },
+  {
+    "paragraph": 785,
+    "text": ""
+  },
+  {
+    "paragraph": 786,
+    "text": "K00163"
+  },
+  {
+    "paragraph": 787,
+    "text": "aceE"
+  },
+  {
+    "paragraph": 788,
+    "text": " pyruvate dehydrogenase E1 component"
+  },
+  {
+    "paragraph": 789,
+    "text": "6360"
+  },
+  {
+    "paragraph": 790,
+    "text": "2948"
+  },
+  {
+    "paragraph": 791,
+    "text": "5116"
+  },
+  {
+    "paragraph": 792,
+    "text": "3322"
+  },
+  {
+    "paragraph": 793,
+    "text": ""
+  },
+  {
+    "paragraph": 794,
+    "text": "K00162"
+  },
+  {
+    "paragraph": 795,
+    "text": "PDHB"
+  },
+  {
+    "paragraph": 796,
+    "text": " pyruvate dehydrogenase E1 component beta subunit "
+  },
+  {
+    "paragraph": 797,
+    "text": "5866"
+  },
+  {
+    "paragraph": 798,
+    "text": "2350"
+  },
+  {
+    "paragraph": 799,
+    "text": "6558"
+  },
+  {
+    "paragraph": 800,
+    "text": "3652"
+  },
+  {
+    "paragraph": 801,
+    "text": ""
+  },
+  {
+    "paragraph": 802,
+    "text": "K00161"
+  },
+  {
+    "paragraph": 803,
+    "text": "PDHA"
+  },
+  {
+    "paragraph": 804,
+    "text": " pyruvate dehydrogenase E1 component alpha subunit"
+  },
+  {
+    "paragraph": 805,
+    "text": "5580"
+  },
+  {
+    "paragraph": 806,
+    "text": "2554"
+  },
+  {
+    "paragraph": 807,
+    "text": "6814"
+  },
+  {
+    "paragraph": 808,
+    "text": "3864"
+  },
+  {
+    "paragraph": 809,
+    "text": ""
+  },
+  {
+    "paragraph": 810,
+    "text": "K00170"
+  },
+  {
+    "paragraph": 811,
+    "text": "porB"
+  },
+  {
+    "paragraph": 812,
+    "text": " pyruvate ferredoxin oxidoreductase beta subunit"
+  },
+  {
+    "paragraph": 813,
+    "text": "8058"
+  },
+  {
+    "paragraph": 814,
+    "text": "5944"
+  },
+  {
+    "paragraph": 815,
+    "text": "9762"
+  },
+  {
+    "paragraph": 816,
+    "text": "6354"
+  },
+  {
+    "paragraph": 817,
+    "text": ""
+  },
+  {
+    "paragraph": 818,
+    "text": "k00382"
+  },
+  {
+    "paragraph": 819,
+    "text": "dld"
+  },
+  {
+    "paragraph": 820,
+    "text": " dihydrolipoamide dehydrogenase "
+  },
+  {
+    "paragraph": 821,
+    "text": "30104"
+  },
+  {
+    "paragraph": 822,
+    "text": "29792"
+  },
+  {
+    "paragraph": 823,
+    "text": "32120"
+  },
+  {
+    "paragraph": 824,
+    "text": "22636"
+  },
+  {
+    "paragraph": 825,
+    "text": ""
+  },
+  {
+    "paragraph": 826,
+    "text": "K00627"
+  },
+  {
+    "paragraph": 827,
+    "text": "DLAT"
+  },
+  {
+    "paragraph": 828,
+    "text": " pyruvate dehydrogenase E2 component (dihydrolipoamide acetyltransferase) "
+  },
+  {
+    "paragraph": 829,
+    "text": "13654"
+  },
+  {
+    "paragraph": 830,
+    "text": "9590"
+  },
+  {
+    "paragraph": 831,
+    "text": "17388"
+  },
+  {
+    "paragraph": 832,
+    "text": "11118"
+  },
+  {
+    "paragraph": 833,
+    "text": "Phosphate acetyltransferase-acetate kinase pathway"
+  },
+  {
+    "paragraph": 834,
+    "text": "K00925"
+  },
+  {
+    "paragraph": 835,
+    "text": "ackA"
+  },
+  {
+    "paragraph": 836,
+    "text": " acetate kinase "
+  },
+  {
+    "paragraph": 837,
+    "text": "22966"
+  },
+  {
+    "paragraph": 838,
+    "text": "18906"
+  },
+  {
+    "paragraph": 839,
+    "text": "26514"
+  },
+  {
+    "paragraph": 840,
+    "text": "13744"
+  },
+  {
+    "paragraph": 841,
+    "text": ""
+  },
+  {
+    "paragraph": 842,
+    "text": "K13788"
+  },
+  {
+    "paragraph": 843,
+    "text": "pta"
+  },
+  {
+    "paragraph": 844,
+    "text": " phosphate acetyltransferase "
+  },
+  {
+    "paragraph": 845,
+    "text": "6376"
+  },
+  {
+    "paragraph": 846,
+    "text": "2894"
+  },
+  {
+    "paragraph": 847,
+    "text": "5212"
+  },
+  {
+    "paragraph": 848,
+    "text": "2832"
+  },
+  {
+    "paragraph": 849,
+    "text": ""
+  },
+  {
+    "paragraph": 850,
+    "text": "K00625"
+  },
+  {
+    "paragraph": 851,
+    "text": "pta"
+  },
+  {
+    "paragraph": 852,
+    "text": " phosphate acetyltransferase "
+  },
+  {
+    "paragraph": 853,
+    "text": "7416"
+  },
+  {
+    "paragraph": 854,
+    "text": "6264"
+  },
+  {
+    "paragraph": 855,
+    "text": "9412"
+  },
+  {
+    "paragraph": 856,
+    "text": "4494"
+  },
+  {
+    "paragraph": 857,
+    "text": ""
+  },
+  {
+    "paragraph": 858,
+    "text": "K01905"
+  },
+  {
+    "paragraph": 859,
+    "text": "acdAB"
+  },
+  {
+    "paragraph": 860,
+    "text": " acetate---CoA ligase (ADP-forming) subunit alpha "
+  },
+  {
+    "paragraph": 861,
+    "text": "10852"
+  },
+  {
+    "paragraph": 862,
+    "text": "13640"
+  },
+  {
+    "paragraph": 863,
+    "text": "14100"
+  },
+  {
+    "paragraph": 864,
+    "text": "12742"
+  },
+  {
+    "paragraph": 865,
+    "text": ""
+  },
+  {
+    "paragraph": 866,
+    "text": "K01895"
+  },
+  {
+    "paragraph": 867,
+    "text": "acss1"
+  },
+  {
+    "paragraph": 868,
+    "text": " acetyl-CoA synthetase"
+  },
+  {
+    "paragraph": 869,
+    "text": "36112"
+  },
+  {
+    "paragraph": 870,
+    "text": "33266"
+  },
+  {
+    "paragraph": 871,
+    "text": "44010"
+  },
+  {
+    "paragraph": 872,
+    "text": "22578"
+  },
+  {
+    "paragraph": 873,
+    "text": ""
+  },
+  {
+    "paragraph": 874,
+    "text": ""
+  },
+  {
+    "paragraph": 875,
+    "text": "Table S7 Economic feasibility analysis"
+  },
+  {
+    "paragraph": 876,
+    "text": ""
+  },
+  {
+    "paragraph": 877,
+    "text": "CaO2+magnetite"
+  },
+  {
+    "paragraph": 878,
+    "text": "Control"
+  },
+  {
+    "paragraph": 879,
+    "text": "The specific methane yield  /(m3 CH4·m-3·d-1)"
+  },
+  {
+    "paragraph": 880,
+    "text": "0.423"
+  },
+  {
+    "paragraph": 881,
+    "text": "0.334"
+  },
+  {
+    "paragraph": 882,
+    "text": "Biogas production volume /(m3·d-1)"
+  },
+  {
+    "paragraph": 883,
+    "text": "929.1"
+  },
+  {
+    "paragraph": 884,
+    "text": "465.23"
+  },
+  {
+    "paragraph": 885,
+    "text": "Biogas calorific value/(MJ·m-3)"
+  },
+  {
+    "paragraph": 886,
+    "text": "25"
+  },
+  {
+    "paragraph": 887,
+    "text": "25"
+  },
+  {
+    "paragraph": 888,
+    "text": "Total energy (10% loss)/(MJ·h-1)"
+  },
+  {
+    "paragraph": 889,
+    "text": "871.03"
+  },
+  {
+    "paragraph": 890,
+    "text": "436.15"
+  },
+  {
+    "paragraph": 891,
+    "text": "Biogas power generation /(kw·h)"
+  },
+  {
+    "paragraph": 892,
+    "text": "1672.38"
+  },
+  {
+    "paragraph": 893,
+    "text": "837.414"
+  },
+  {
+    "paragraph": 894,
+    "text": "Operating temperature/(℃)"
+  },
+  {
+    "paragraph": 895,
+    "text": "35"
+  },
+  {
+    "paragraph": 896,
+    "text": "35"
+  },
+  {
+    "paragraph": 897,
+    "text": "Generating income (CNY)"
+  },
+  {
+    "paragraph": 898,
+    "text": "889.71"
+  },
+  {
+    "paragraph": 899,
+    "text": "445.50"
+  },
+  {
+    "paragraph": 900,
+    "text": "Profit (CNY)"
+  },
+  {
+    "paragraph": 901,
+    "text": "854.78"
+  },
+  {
+    "paragraph": 902,
+    "text": "445.50"
+  },
+  {
+    "paragraph": 903,
+    "text": "*The volume of anaerobic digestion tank for food waste is 900 m3, the treatment capacity is 16t/d, the filling rate is 60%, and the hydraulic retention time is 20 days. The price of magnetite is converted to 1200 CNY/ton. The price of CaO2 is converted into 6000 CNY/ton. The daily dosage of calcium peroxide is 5.4kg, and the daily dosage of magnetite is 10.44kg. The biogas electricity price in Chongqing is 0.532CNY·(kw·h)-1."
+  },
+  {
+    "paragraph": 904,
+    "text": ""
+  }
+]

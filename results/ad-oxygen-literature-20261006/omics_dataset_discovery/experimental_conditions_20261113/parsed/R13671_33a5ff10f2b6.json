@@ -1,0 +1,842 @@
+[
+  {
+    "paragraph": 1,
+    "text": "Supplementary Information for"
+  },
+  {
+    "paragraph": 2,
+    "text": "Synchronously enhanced methanogenesis performance and reduced antibiotic resistance genes of cattle manure anaerobic digestion by air nanobubble water"
+  },
+  {
+    "paragraph": 3,
+    "text": ""
+  },
+  {
+    "paragraph": 4,
+    "text": "Contents:"
+  },
+  {
+    "paragraph": 5,
+    "text": "Methods S1 Metagenomic analysis of antibiotic resistance genes and methanogenesis in anaerobic digestion Methods S2 Modified Gompertz equation"
+  },
+  {
+    "paragraph": 6,
+    "text": "Table S1 Physicochemical characteristics of cattle manure and digested sludge"
+  },
+  {
+    "paragraph": 7,
+    "text": "Table S2 The properties of air nanobubble water"
+  },
+  {
+    "paragraph": 8,
+    "text": "Fig. S1 Particle size of cow manure"
+  },
+  {
+    "paragraph": 9,
+    "text": "Fig. S2 Size and concentration of nanobubble water prepared by a nanobubble water manufacturing mechanism"
+  },
+  {
+    "paragraph": 10,
+    "text": "Fig. S3 Changes in volatile fatty acids in digesters during anaerobic digestion"
+  },
+  {
+    "paragraph": 11,
+    "text": "Fig. S4 Changes in the relative abundances of bacterial and archaeal communities in different digesters (a, bacterial phylum level; b, archaeal genus level)"
+  },
+  {
+    "paragraph": 12,
+    "text": "Fig. S5 Chao1 richness at the bacterial phylum level"
+  },
+  {
+    "paragraph": 13,
+    "text": "Fig. S6 Changes in the top 29 antibiotic resistance genes on day 21 (a), and in the top 29 antibiotic resistance genes on day 49 (b) in anaerobic digestion"
+  },
+  {
+    "paragraph": 14,
+    "text": "Fig. S7 Heatmap of correlation of macrolide-lincosamide-streptogramin antibiotic resistance genes with environmental factors (a), and major bacterial phyla (b), and heatmap of correlation of tetracycline type antibiotic resistance genes with environmental factors (c), and major bacterial phyla (d)"
+  },
+  {
+    "paragraph": 15,
+    "text": "Fig. S8 Abundance changes of the top 10 metagenome-assembled genomes bins"
+  },
+  {
+    "paragraph": 16,
+    "text": "Fig. S9 Sample-level weighted indices for plasmid and non-plasmid fractions (a), and the proportion of plasmid-borne antibiotic resistance genes (b)"
+  },
+  {
+    "paragraph": 17,
+    "text": "Fig. S10 Heatmap of the functional genes expression related to biofilm formation, antioxidant, DNA repair and recombination, and the type IV secretion system in different digesters"
+  },
+  {
+    "paragraph": 18,
+    "text": ""
+  },
+  {
+    "paragraph": 19,
+    "text": ""
+  },
+  {
+    "paragraph": 20,
+    "text": ""
+  },
+  {
+    "paragraph": 21,
+    "text": ""
+  },
+  {
+    "paragraph": 22,
+    "text": ""
+  },
+  {
+    "paragraph": 23,
+    "text": ""
+  },
+  {
+    "paragraph": 24,
+    "text": ""
+  },
+  {
+    "paragraph": 25,
+    "text": ""
+  },
+  {
+    "paragraph": 26,
+    "text": ""
+  },
+  {
+    "paragraph": 27,
+    "text": ""
+  },
+  {
+    "paragraph": 28,
+    "text": ""
+  },
+  {
+    "paragraph": 29,
+    "text": ""
+  },
+  {
+    "paragraph": 30,
+    "text": ""
+  },
+  {
+    "paragraph": 31,
+    "text": ""
+  },
+  {
+    "paragraph": 32,
+    "text": ""
+  },
+  {
+    "paragraph": 33,
+    "text": ""
+  },
+  {
+    "paragraph": 34,
+    "text": ""
+  },
+  {
+    "paragraph": 35,
+    "text": ""
+  },
+  {
+    "paragraph": 36,
+    "text": ""
+  },
+  {
+    "paragraph": 37,
+    "text": "Methods S1 Metagenomic analysis of antibiotic resistance genes and methanogenesis in anaerobic digestion"
+  },
+  {
+    "paragraph": 38,
+    "text": "Metagenomic sequencing was conducted to compare ARG profiles and methanogenesis-related metabolic potential in samples collected on days 21 and 49 of AD. Metagenomic DNA was paired-end sequenced on the Illumina NovaSeq 6000 platform. After quality control, clean reads were assembled with MEGAHIT (v1.2.9), and contigs >500 bp were retained. ORFs were predicted using MetaGeneMark (v3.2.6), and coding sequences <100 nt were discarded. A non-redundant gene catalog was generated with CD-HIT (v4.6.1) (95% identity, 90% coverage), and clean reads were mapped back using Bowtie2 (v2.2.0) to estimate gene abundance. Predicted proteins were annotated against the NR_meta and KEGG (v87.1) databases using DIAMOND (v0.9.14), with emphasis on methanogenesis-related genes. ARGs were identified using ARG-OAP 3.0 with the SARG database (E-value < 1e-10, identity ≥ 80%, query coverage ≥ 80%) and normalized to 16S rRNA gene copy numbers. MGEs were quantified using the same criteria."
+  },
+  {
+    "paragraph": 39,
+    "text": ""
+  },
+  {
+    "paragraph": 40,
+    "text": ""
+  },
+  {
+    "paragraph": 41,
+    "text": ""
+  },
+  {
+    "paragraph": 42,
+    "text": ""
+  },
+  {
+    "paragraph": 43,
+    "text": ""
+  },
+  {
+    "paragraph": 44,
+    "text": ""
+  },
+  {
+    "paragraph": 45,
+    "text": ""
+  },
+  {
+    "paragraph": 46,
+    "text": ""
+  },
+  {
+    "paragraph": 47,
+    "text": ""
+  },
+  {
+    "paragraph": 48,
+    "text": ""
+  },
+  {
+    "paragraph": 49,
+    "text": ""
+  },
+  {
+    "paragraph": 50,
+    "text": "Methods S2 Modified Gompertz equation"
+  },
+  {
+    "paragraph": 51,
+    "text": "y=UMP×exp-expRm×eUMPλ－t+1"
+  },
+  {
+    "paragraph": 52,
+    "text": "where y is the cumulative methane yield, UMP is the ultimate methane production, Rm is the maximum methane yield rate, λ is the lag phase time, and e=2.71 is Euler’s number."
+  },
+  {
+    "paragraph": 53,
+    "text": ""
+  },
+  {
+    "paragraph": 54,
+    "text": ""
+  },
+  {
+    "paragraph": 55,
+    "text": ""
+  },
+  {
+    "paragraph": 56,
+    "text": ""
+  },
+  {
+    "paragraph": 57,
+    "text": ""
+  },
+  {
+    "paragraph": 58,
+    "text": ""
+  },
+  {
+    "paragraph": 59,
+    "text": ""
+  },
+  {
+    "paragraph": 60,
+    "text": ""
+  },
+  {
+    "paragraph": 61,
+    "text": ""
+  },
+  {
+    "paragraph": 62,
+    "text": ""
+  },
+  {
+    "paragraph": 63,
+    "text": ""
+  },
+  {
+    "paragraph": 64,
+    "text": ""
+  },
+  {
+    "paragraph": 65,
+    "text": ""
+  },
+  {
+    "paragraph": 66,
+    "text": ""
+  },
+  {
+    "paragraph": 67,
+    "text": ""
+  },
+  {
+    "paragraph": 68,
+    "text": ""
+  },
+  {
+    "paragraph": 69,
+    "text": ""
+  },
+  {
+    "paragraph": 70,
+    "text": ""
+  },
+  {
+    "paragraph": 71,
+    "text": ""
+  },
+  {
+    "paragraph": 72,
+    "text": ""
+  },
+  {
+    "paragraph": 73,
+    "text": "Table S1 Physicochemical characteristics of cattle manure and digested sludge"
+  },
+  {
+    "paragraph": 74,
+    "text": "Parameters"
+  },
+  {
+    "paragraph": 75,
+    "text": "Cattle manure"
+  },
+  {
+    "paragraph": 76,
+    "text": "Mesophilic digested sludge"
+  },
+  {
+    "paragraph": 77,
+    "text": "Psychrotrophic digested sludge"
+  },
+  {
+    "paragraph": 78,
+    "text": "Total solids (TS %)"
+  },
+  {
+    "paragraph": 79,
+    "text": "30.2 ± 0.3"
+  },
+  {
+    "paragraph": 80,
+    "text": "4.3 ± 0.1"
+  },
+  {
+    "paragraph": 81,
+    "text": "4.5 ± 0.1"
+  },
+  {
+    "paragraph": 82,
+    "text": "Volatile solids (VS %)"
+  },
+  {
+    "paragraph": 83,
+    "text": "12.0 ± 0.2"
+  },
+  {
+    "paragraph": 84,
+    "text": "2.3 ± 0.1"
+  },
+  {
+    "paragraph": 85,
+    "text": "2.6 ± 0.1"
+  },
+  {
+    "paragraph": 86,
+    "text": "VS/TS (%)"
+  },
+  {
+    "paragraph": 87,
+    "text": "39.8 ± 0.2"
+  },
+  {
+    "paragraph": 88,
+    "text": "54.5 ± 0.2"
+  },
+  {
+    "paragraph": 89,
+    "text": "57.0 ± 0.9"
+  },
+  {
+    "paragraph": 90,
+    "text": "C (%)"
+  },
+  {
+    "paragraph": 91,
+    "text": "18.4 ± 0.1"
+  },
+  {
+    "paragraph": 92,
+    "text": "26.1 ± 0.1"
+  },
+  {
+    "paragraph": 93,
+    "text": "27.1 ± 0.1"
+  },
+  {
+    "paragraph": 94,
+    "text": "H (%)"
+  },
+  {
+    "paragraph": 95,
+    "text": "2.5 ± 0.1"
+  },
+  {
+    "paragraph": 96,
+    "text": "4.2 ± 0.0"
+  },
+  {
+    "paragraph": 97,
+    "text": "4.4 ± 0.2"
+  },
+  {
+    "paragraph": 98,
+    "text": "N (%)"
+  },
+  {
+    "paragraph": 99,
+    "text": "0.9 ± 0.0"
+  },
+  {
+    "paragraph": 100,
+    "text": "3.8 ± 0.1"
+  },
+  {
+    "paragraph": 101,
+    "text": "3.9 ± 0.0"
+  },
+  {
+    "paragraph": 102,
+    "text": "S (%)"
+  },
+  {
+    "paragraph": 103,
+    "text": "0.4 ± 0.0"
+  },
+  {
+    "paragraph": 104,
+    "text": "0.8 ± 0.0"
+  },
+  {
+    "paragraph": 105,
+    "text": "0.8 ± 0.0"
+  },
+  {
+    "paragraph": 106,
+    "text": "C/N"
+  },
+  {
+    "paragraph": 107,
+    "text": "21.4 ± 0.1"
+  },
+  {
+    "paragraph": 108,
+    "text": "6.9 ± 0.1"
+  },
+  {
+    "paragraph": 109,
+    "text": "7.0 ± 0.0"
+  },
+  {
+    "paragraph": 110,
+    "text": "pH"
+  },
+  {
+    "paragraph": 111,
+    "text": "7.2 ± 0.0"
+  },
+  {
+    "paragraph": 112,
+    "text": "7.4 ± 0.0"
+  },
+  {
+    "paragraph": 113,
+    "text": "7.6 ± 0.0"
+  },
+  {
+    "paragraph": 114,
+    "text": ""
+  },
+  {
+    "paragraph": 115,
+    "text": ""
+  },
+  {
+    "paragraph": 116,
+    "text": ""
+  },
+  {
+    "paragraph": 117,
+    "text": ""
+  },
+  {
+    "paragraph": 118,
+    "text": ""
+  },
+  {
+    "paragraph": 119,
+    "text": ""
+  },
+  {
+    "paragraph": 120,
+    "text": ""
+  },
+  {
+    "paragraph": 121,
+    "text": ""
+  },
+  {
+    "paragraph": 122,
+    "text": ""
+  },
+  {
+    "paragraph": 123,
+    "text": ""
+  },
+  {
+    "paragraph": 124,
+    "text": ""
+  },
+  {
+    "paragraph": 125,
+    "text": ""
+  },
+  {
+    "paragraph": 126,
+    "text": ""
+  },
+  {
+    "paragraph": 127,
+    "text": ""
+  },
+  {
+    "paragraph": 128,
+    "text": ""
+  },
+  {
+    "paragraph": 129,
+    "text": ""
+  },
+  {
+    "paragraph": 130,
+    "text": "Table S2 The properties of air nanobubble water"
+  },
+  {
+    "paragraph": 131,
+    "text": ""
+  },
+  {
+    "paragraph": 132,
+    "text": "DO (mg L-1)"
+  },
+  {
+    "paragraph": 133,
+    "text": "ORP (mV)"
+  },
+  {
+    "paragraph": 134,
+    "text": "Conductivity (µS cm-1)"
+  },
+  {
+    "paragraph": 135,
+    "text": "Air-NBW"
+  },
+  {
+    "paragraph": 136,
+    "text": "8.8 ± 0.2"
+  },
+  {
+    "paragraph": 137,
+    "text": "291.5 ± 5.0"
+  },
+  {
+    "paragraph": 138,
+    "text": "3.1 ± 0.0"
+  },
+  {
+    "paragraph": 139,
+    "text": ""
+  },
+  {
+    "paragraph": 140,
+    "text": ""
+  },
+  {
+    "paragraph": 141,
+    "text": ""
+  },
+  {
+    "paragraph": 142,
+    "text": ""
+  },
+  {
+    "paragraph": 143,
+    "text": ""
+  },
+  {
+    "paragraph": 144,
+    "text": ""
+  },
+  {
+    "paragraph": 145,
+    "text": ""
+  },
+  {
+    "paragraph": 146,
+    "text": ""
+  },
+  {
+    "paragraph": 147,
+    "text": ""
+  },
+  {
+    "paragraph": 148,
+    "text": ""
+  },
+  {
+    "paragraph": 149,
+    "text": ""
+  },
+  {
+    "paragraph": 150,
+    "text": ""
+  },
+  {
+    "paragraph": 151,
+    "text": ""
+  },
+  {
+    "paragraph": 152,
+    "text": ""
+  },
+  {
+    "paragraph": 153,
+    "text": ""
+  },
+  {
+    "paragraph": 154,
+    "text": ""
+  },
+  {
+    "paragraph": 155,
+    "text": ""
+  },
+  {
+    "paragraph": 156,
+    "text": ""
+  },
+  {
+    "paragraph": 157,
+    "text": ""
+  },
+  {
+    "paragraph": 158,
+    "text": ""
+  },
+  {
+    "paragraph": 159,
+    "text": "Fig. S1 Particle size of cow manure"
+  },
+  {
+    "paragraph": 160,
+    "text": ""
+  },
+  {
+    "paragraph": 161,
+    "text": "Fig. S2 Size and concentration of nanobubble water prepared by a nanobubble water manufacturing mechanism"
+  },
+  {
+    "paragraph": 162,
+    "text": ""
+  },
+  {
+    "paragraph": 163,
+    "text": ""
+  },
+  {
+    "paragraph": 164,
+    "text": ""
+  },
+  {
+    "paragraph": 165,
+    "text": "Fig. S3 Changes in volatile fatty acids in digesters during anaerobic digestion"
+  },
+  {
+    "paragraph": 166,
+    "text": ""
+  },
+  {
+    "paragraph": 167,
+    "text": "Fig. S4 Changes in the relative abundances of bacterial and archaeal communities in different digesters (a, bacterial phylum level; b, archaeal genus level)"
+  },
+  {
+    "paragraph": 168,
+    "text": ""
+  },
+  {
+    "paragraph": 169,
+    "text": ""
+  },
+  {
+    "paragraph": 170,
+    "text": ""
+  },
+  {
+    "paragraph": 171,
+    "text": ""
+  },
+  {
+    "paragraph": 172,
+    "text": ""
+  },
+  {
+    "paragraph": 173,
+    "text": ""
+  },
+  {
+    "paragraph": 174,
+    "text": ""
+  },
+  {
+    "paragraph": 175,
+    "text": ""
+  },
+  {
+    "paragraph": 176,
+    "text": ""
+  },
+  {
+    "paragraph": 177,
+    "text": ""
+  },
+  {
+    "paragraph": 178,
+    "text": ""
+  },
+  {
+    "paragraph": 179,
+    "text": ""
+  },
+  {
+    "paragraph": 180,
+    "text": ""
+  },
+  {
+    "paragraph": 181,
+    "text": "Fig. S5 Chao1 richness at the bacterial phylum level"
+  },
+  {
+    "paragraph": 182,
+    "text": ""
+  },
+  {
+    "paragraph": 183,
+    "text": ""
+  },
+  {
+    "paragraph": 184,
+    "text": ""
+  },
+  {
+    "paragraph": 185,
+    "text": ""
+  },
+  {
+    "paragraph": 186,
+    "text": ""
+  },
+  {
+    "paragraph": 187,
+    "text": ""
+  },
+  {
+    "paragraph": 188,
+    "text": ""
+  },
+  {
+    "paragraph": 189,
+    "text": "Fig. S6 Changes in the top 29 antibiotic resistance genes on day 21 (a), and in the top 29 antibiotic resistance genes on day 49 (b) in anaerobic digestion"
+  },
+  {
+    "paragraph": 190,
+    "text": ""
+  },
+  {
+    "paragraph": 191,
+    "text": ""
+  },
+  {
+    "paragraph": 192,
+    "text": ""
+  },
+  {
+    "paragraph": 193,
+    "text": ""
+  },
+  {
+    "paragraph": 194,
+    "text": ""
+  },
+  {
+    "paragraph": 195,
+    "text": ""
+  },
+  {
+    "paragraph": 196,
+    "text": ""
+  },
+  {
+    "paragraph": 197,
+    "text": ""
+  },
+  {
+    "paragraph": 198,
+    "text": ""
+  },
+  {
+    "paragraph": 199,
+    "text": ""
+  },
+  {
+    "paragraph": 200,
+    "text": ""
+  },
+  {
+    "paragraph": 201,
+    "text": "Fig. S7 Heatmap of correlation of macrolide-lincosamide-streptogramin antibiotic resistance genes with environmental factors (a), and major bacterial phyla (b), and heatmap of correlation of tetracycline type antibiotic resistance genes with environmental factors (c), and major bacterial phyla (d) (* p-value < 0.05; ** p-value < 0.01; *** p-value < 0.001.)"
+  },
+  {
+    "paragraph": 202,
+    "text": ""
+  },
+  {
+    "paragraph": 203,
+    "text": ""
+  },
+  {
+    "paragraph": 204,
+    "text": "Fig. S8 Abundance changes of the top 10 metagenome-assembled genomes bins"
+  },
+  {
+    "paragraph": 205,
+    "text": ""
+  },
+  {
+    "paragraph": 206,
+    "text": ""
+  },
+  {
+    "paragraph": 207,
+    "text": ""
+  },
+  {
+    "paragraph": 208,
+    "text": "Fig. S9 Sample-level weighted indices for plasmid and non-plasmid fractions (a), and the proportion of plasmid-borne antibiotic resistance genes (b)"
+  },
+  {
+    "paragraph": 209,
+    "text": ""
+  },
+  {
+    "paragraph": 210,
+    "text": "Fig. S10 Heatmap of the functional genes expression related to biofilm formation, antioxidant, DNA repair and recombination, and the type IV secretion system in different digesters"
+  }
+]

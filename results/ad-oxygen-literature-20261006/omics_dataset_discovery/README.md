@@ -1,5 +1,7 @@
 # 可复用群落MG／MT数据与关联论文发现
 
+**实验条件比较（2026-11-13）：**[22篇shotgun论文的分组、供氧与测序设计Excel](experimental_conditions_20261113/shotgun_AD_experimental_conditions.xlsx) · [比较口径与来源说明](experimental_conditions_20261113/README.md)。仅新增条件比较成果；原文献库、项目状态和原件未改。
+
 目标是找到可二次分析的群落shotgun DNA/RNA及可追溯的氧处理设计，进一步评估ARG、MGE、病毒/宿主分析的可能性。论文相关不等于原始数据可用；有公开项目也不等于能做氧差异检验。原机制综述已暂存，原件和原判断保留。
 
 **先读：[详细方法（双向发现、层次/可用性、样本关系、四个实际案例）](methods/METHODS.md)**。全部实际式与参数见[检索式附表](methods/QUERY_APPENDIX.md)，新增60的选择顺序与来源见[审计表](methods/SELECTION_AUDIT.md)。本次更新只审计方法，没有新检索、重筛或FASTQ下载。
