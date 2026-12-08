@@ -10,4 +10,4 @@
 - [265条初筛及覆盖限制](screening_summary_zh.md)
 - [未决问题](pending.csv) · [来源核查](source_audit_zh.md) · [检索记录](search_log/README.md) · [续跑进度](progress.json)
 
-当前为第一阶段的阶段版。优先补核最接近综述的原引文、关键共培养的附件和未决实验关联。
+当前为第一阶段的阶段版。优先补核最接近综述的原引文、R13281 图文差异和未决实验关联。
