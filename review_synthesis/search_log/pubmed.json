@@ -1,0 +1,415 @@
+[
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (microaeration OR micro-aeration OR microoxygenation OR \"oxygen dosing\" OR \"limited oxygen\") AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt]) AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28microaeration+OR+micro-aeration+OR+microoxygenation+OR+%22oxygen+dosing%22+OR+%22limited+oxygen%22%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "count": "0",
+   "retmax": "0",
+   "retstart": "0",
+   "idlist": [],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"microaeration\"[All Fields] OR \"micro-aeration\"[All Fields] OR \"microoxygenation\"[All Fields] OR \"oxygen dosing\"[All Fields] OR \"limited oxygen\"[All Fields]) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type]) AND 2026/10/01:2026/12/08[Electronic Publication Date]",
+   "warninglist": {
+    "phrasesignored": [],
+    "quotedphrasesnotfound": [],
+    "outputmessages": [
+     "No items found."
+    ]
+   }
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (microaeration OR micro-aeration OR microoxygenation OR \"oxygen dosing\" OR \"limited oxygen\") AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28microaeration+OR+micro-aeration+OR+microoxygenation+OR+%22oxygen+dosing%22+OR+%22limited+oxygen%22%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "count": "2",
+   "retmax": "2",
+   "retstart": "0",
+   "idlist": [
+    "43139103",
+    "43103080"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"microaeration\"[All Fields] OR \"micro-aeration\"[All Fields] OR \"microoxygenation\"[All Fields] OR \"oxygen dosing\"[All Fields] OR \"limited oxygen\"[All Fields]) AND 2026/10/01:2026/12/08[Electronic Publication Date]"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (microaeration OR micro-aeration OR microoxygenation OR \"oxygen dosing\" OR \"limited oxygen\") AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28microaeration+OR+micro-aeration+OR+microoxygenation+OR+%22oxygen+dosing%22+OR+%22limited+oxygen%22%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "16",
+   "retmax": "16",
+   "retstart": "0",
+   "idlist": [
+    "42289253",
+    "41795578",
+    "41155115",
+    "40447934",
+    "40179728",
+    "39946880",
+    "38713232",
+    "38402967",
+    "37993050",
+    "37809492",
+    "37268090",
+    "36216713",
+    "34971773",
+    "33878497",
+    "31923694",
+    "30144516"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"microaeration\"[All Fields] OR \"micro-aeration\"[All Fields] OR \"microoxygenation\"[All Fields] OR \"oxygen dosing\"[All Fields] OR \"limited oxygen\"[All Fields]) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type])"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (microaeration OR micro-aeration OR microoxygenation OR \"oxygen dosing\" OR \"limited oxygen\")",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28microaeration+OR+micro-aeration+OR+microoxygenation+OR+%22oxygen+dosing%22+OR+%22limited+oxygen%22%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "count": "80",
+   "retmax": "80",
+   "retstart": "0",
+   "idlist": [
+    "43139103",
+    "43103080",
+    "42852198",
+    "42702255",
+    "42691671",
+    "42405999",
+    "42289253",
+    "42219127",
+    "42140853",
+    "41900289",
+    "41795578",
+    "41750451",
+    "41155115",
+    "41016558",
+    "40598907",
+    "40447934",
+    "40272234",
+    "40179728",
+    "40096868",
+    "39946880",
+    "39662327",
+    "39547298",
+    "38713232",
+    "38703955",
+    "38583676",
+    "38580315",
+    "38402967",
+    "38305902",
+    "38094917",
+    "37993050",
+    "37809492",
+    "37764193",
+    "37565790",
+    "37423410",
+    "37268090",
+    "36414145",
+    "36216713",
+    "35949076",
+    "35810635",
+    "34999025",
+    "34971773",
+    "34481377",
+    "34467892",
+    "33878497",
+    "33751974",
+    "33611022",
+    "33326896",
+    "35517111",
+    "32871320",
+    "32298914",
+    "32283434",
+    "31923694",
+    "31699403",
+    "31541792",
+    "31228743",
+    "31188049",
+    "30568887",
+    "30261335",
+    "30144516",
+    "28216003",
+    "28065666",
+    "27898314",
+    "27532802",
+    "27372134",
+    "27364332",
+    "26247757",
+    "25306445",
+    "24569280",
+    "24290969",
+    "23290270",
+    "22903593",
+    "21977645",
+    "21906933",
+    "19942432",
+    "19157839",
+    "18441931",
+    "17346005",
+    "16480863",
+    "16313023",
+    "16083105"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"microaeration\"[All Fields] OR \"micro-aeration\"[All Fields] OR \"microoxygenation\"[All Fields] OR \"oxygen dosing\"[All Fields] OR \"limited oxygen\"[All Fields])"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (\"oxygen stress\" OR \"oxygen tolerance\" OR \"oxygen scavenging\" OR \"oxygen exposure\" OR \"microbial resilience\") AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt]) AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28%22oxygen+stress%22+OR+%22oxygen+tolerance%22+OR+%22oxygen+scavenging%22+OR+%22oxygen+exposure%22+OR+%22microbial+resilience%22%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "1",
+   "retmax": "1",
+   "retstart": "0",
+   "idlist": [
+    "43080467"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"oxygen stress\"[All Fields] OR \"oxygen tolerance\"[All Fields] OR \"oxygen scavenging\"[All Fields] OR \"oxygen exposure\"[All Fields] OR \"microbial resilience\"[All Fields]) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type]) AND 2026/10/01:2026/12/08[Electronic Publication Date]"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (\"oxygen stress\" OR \"oxygen tolerance\" OR \"oxygen scavenging\" OR \"oxygen exposure\" OR \"microbial resilience\") AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28%22oxygen+stress%22+OR+%22oxygen+tolerance%22+OR+%22oxygen+scavenging%22+OR+%22oxygen+exposure%22+OR+%22microbial+resilience%22%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "4",
+   "retmax": "4",
+   "retstart": "0",
+   "idlist": [
+    "43124431",
+    "43110079",
+    "43080467",
+    "43064212"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"oxygen stress\"[All Fields] OR \"oxygen tolerance\"[All Fields] OR \"oxygen scavenging\"[All Fields] OR \"oxygen exposure\"[All Fields] OR \"microbial resilience\"[All Fields]) AND 2026/10/01:2026/12/08[Electronic Publication Date]"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (\"oxygen stress\" OR \"oxygen tolerance\" OR \"oxygen scavenging\" OR \"oxygen exposure\" OR \"microbial resilience\") AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28%22oxygen+stress%22+OR+%22oxygen+tolerance%22+OR+%22oxygen+scavenging%22+OR+%22oxygen+exposure%22+OR+%22microbial+resilience%22%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "2",
+   "retmax": "2",
+   "retstart": "0",
+   "idlist": [
+    "43080467",
+    "36216713"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"oxygen stress\"[All Fields] OR \"oxygen tolerance\"[All Fields] OR \"oxygen scavenging\"[All Fields] OR \"oxygen exposure\"[All Fields] OR \"microbial resilience\"[All Fields]) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type])"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (\"oxygen stress\" OR \"oxygen tolerance\" OR \"oxygen scavenging\" OR \"oxygen exposure\" OR \"microbial resilience\")",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28%22oxygen+stress%22+OR+%22oxygen+tolerance%22+OR+%22oxygen+scavenging%22+OR+%22oxygen+exposure%22+OR+%22microbial+resilience%22%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "38",
+   "retmax": "38",
+   "retstart": "0",
+   "idlist": [
+    "43124431",
+    "43110079",
+    "43080467",
+    "43064212",
+    "42219127",
+    "42060748",
+    "42022275",
+    "41691814",
+    "41654532",
+    "41653729",
+    "41436738",
+    "41254797",
+    "40949424",
+    "39612818",
+    "39098357",
+    "38909869",
+    "38580315",
+    "37989418",
+    "37577416",
+    "37169886",
+    "36216713",
+    "36083837",
+    "35265057",
+    "33893122",
+    "33363133",
+    "31181514",
+    "30579103",
+    "27372134",
+    "26111261",
+    "25531640",
+    "25398869",
+    "23761278",
+    "20299209",
+    "23765886",
+    "17489274",
+    "16749308",
+    "8837417",
+    "2855706"
+   ],
+   "translationset": [],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND (\"oxygen stress\"[All Fields] OR \"oxygen tolerance\"[All Fields] OR \"oxygen scavenging\"[All Fields] OR \"oxygen exposure\"[All Fields] OR \"microbial resilience\"[All Fields])"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (oxygen AND (syntrophy OR \"cross-feeding\" OR \"substrate competition\" OR \"carbon partitioning\" OR \"methane recovery\")) AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt]) AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28oxygen+AND+%28syntrophy+OR+%22cross-feeding%22+OR+%22substrate+competition%22+OR+%22carbon+partitioning%22+OR+%22methane+recovery%22%29%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "0",
+   "retmax": "0",
+   "retstart": "0",
+   "idlist": [],
+   "translationset": [
+    {
+     "from": "oxygen",
+     "to": "\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen's\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator's\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]"
+    }
+   ],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND ((\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen s\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator s\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]) AND (\"syntrophy\"[All Fields] OR \"cross-feeding\"[All Fields] OR \"substrate competition\"[All Fields] OR \"carbon partitioning\"[All Fields] OR \"methane recovery\"[All Fields])) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type]) AND 2026/10/01:2026/12/08[Electronic Publication Date]",
+   "warninglist": {
+    "phrasesignored": [],
+    "quotedphrasesnotfound": [],
+    "outputmessages": [
+     "No items found."
+    ]
+   }
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (oxygen AND (syntrophy OR \"cross-feeding\" OR \"substrate competition\" OR \"carbon partitioning\" OR \"methane recovery\")) AND (\"2026/10/01\"[epdat] : \"2026/12/08\"[epdat])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28oxygen+AND+%28syntrophy+OR+%22cross-feeding%22+OR+%22substrate+competition%22+OR+%22carbon+partitioning%22+OR+%22methane+recovery%22%29%29+AND+%28%222026%2F10%2F01%22%5Bepdat%5D+%3A+%222026%2F12%2F08%22%5Bepdat%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "2",
+   "retmax": "2",
+   "retstart": "0",
+   "idlist": [
+    "43002995",
+    "42833542"
+   ],
+   "translationset": [
+    {
+     "from": "oxygen",
+     "to": "\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen's\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator's\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]"
+    }
+   ],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND ((\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen s\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator s\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]) AND (\"syntrophy\"[All Fields] OR \"cross-feeding\"[All Fields] OR \"substrate competition\"[All Fields] OR \"carbon partitioning\"[All Fields] OR \"methane recovery\"[All Fields])) AND 2026/10/01:2026/12/08[Electronic Publication Date]"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (oxygen AND (syntrophy OR \"cross-feeding\" OR \"substrate competition\" OR \"carbon partitioning\" OR \"methane recovery\")) AND (review[pt] OR review[ti] OR perspective[ti] OR meta-analysis[pt])",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28oxygen+AND+%28syntrophy+OR+%22cross-feeding%22+OR+%22substrate+competition%22+OR+%22carbon+partitioning%22+OR+%22methane+recovery%22%29%29+AND+%28review%5Bpt%5D+OR+review%5Bti%5D+OR+perspective%5Bti%5D+OR+meta-analysis%5Bpt%5D%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "error": "{\"error\":\"API rate limit exceeded\",\"api-key\":\"90.96.187.6\",\"count\":\"4\",\"limit\":\"3\"}\n"
+  },
+  "retry": {
+   "count": "1",
+   "retmax": "1",
+   "retstart": "0",
+   "idlist": [
+    "17628630"
+   ],
+   "translationset": [
+    {
+     "from": "oxygen",
+     "to": "\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen's\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator's\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]"
+    }
+   ],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND ((\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen s\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator s\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]) AND (\"syntrophy\"[All Fields] OR \"cross-feeding\"[All Fields] OR \"substrate competition\"[All Fields] OR \"carbon partitioning\"[All Fields] OR \"methane recovery\"[All Fields])) AND (\"review\"[Publication Type] OR \"review\"[Title] OR \"perspective\"[Title] OR \"meta-analysis\"[Publication Type])"
+  }
+ },
+ {
+  "query": "(\"anaerobic digestion\" OR \"anaerobic digester\" OR methanogenesis) AND (oxygen AND (syntrophy OR \"cross-feeding\" OR \"substrate competition\" OR \"carbon partitioning\" OR \"methane recovery\"))",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22anaerobic+digestion%22+OR+%22anaerobic+digester%22+OR+methanogenesis%29+AND+%28oxygen+AND+%28syntrophy+OR+%22cross-feeding%22+OR+%22substrate+competition%22+OR+%22carbon+partitioning%22+OR+%22methane+recovery%22%29%29&retmode=json&retmax=9999",
+  "date": "2026-12-08",
+  "result": {
+   "count": "43",
+   "retmax": "43",
+   "retstart": "0",
+   "idlist": [
+    "43002995",
+    "42833542",
+    "42781615",
+    "42633823",
+    "42571800",
+    "42190958",
+    "42044854",
+    "42019695",
+    "41951708",
+    "41605273",
+    "41290112",
+    "41177029",
+    "40653119",
+    "40288130",
+    "39153540",
+    "38993655",
+    "38982749",
+    "38908765",
+    "38599330",
+    "38305902",
+    "36731254",
+    "36579871",
+    "36464001",
+    "34875372",
+    "34399372",
+    "34348434",
+    "34195589",
+    "33294684",
+    "32413600",
+    "30740487",
+    "28402870",
+    "27039352",
+    "26948667",
+    "26428233",
+    "26272096",
+    "26238293",
+    "21970369",
+    "23765886",
+    "18707861",
+    "18295719",
+    "17628630",
+    "15260343",
+    "12926690"
+   ],
+   "translationset": [
+    {
+     "from": "oxygen",
+     "to": "\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen's\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator's\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]"
+    }
+   ],
+   "querytranslation": "(\"anaerobic digestion\"[All Fields] OR \"anaerobic digester\"[All Fields] OR \"methanogenesis\"[All Fields]) AND ((\"cell respiration\"[MeSH Terms] OR (\"cell\"[All Fields] AND \"respiration\"[All Fields]) OR \"cell respiration\"[All Fields] OR \"oxygenation\"[All Fields] OR \"oxygen\"[Supplementary Concept] OR \"oxygen\"[All Fields] OR \"oxygen\"[MeSH Terms] OR \"oxygen s\"[All Fields] OR \"oxygenate\"[All Fields] OR \"oxygenated\"[All Fields] OR \"oxygenates\"[All Fields] OR \"oxygenating\"[All Fields] OR \"oxygenations\"[All Fields] OR \"oxygenative\"[All Fields] OR \"oxygenator s\"[All Fields] OR \"oxygenators\"[MeSH Terms] OR \"oxygenators\"[All Fields] OR \"oxygenator\"[All Fields] OR \"oxygene\"[All Fields] OR \"oxygenic\"[All Fields] OR \"oxygenous\"[All Fields] OR \"oxygens\"[All Fields]) AND (\"syntrophy\"[All Fields] OR \"cross-feeding\"[All Fields] OR \"substrate competition\"[All Fields] OR \"carbon partitioning\"[All Fields] OR \"methane recovery\"[All Fields]))"
+  }
+ }
+]
