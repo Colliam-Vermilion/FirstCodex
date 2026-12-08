@@ -15,3 +15,5 @@
 2026-12-09 回查引文。R11596 §4 所引 Botheju & Bakke (2011) 在旧综述分支有稳定ID SG-9E95D5F3F89B。NVA API书目及公开文件链接服务可读取元数据，PDF下载返回403，期刊开放PDF入口亦为403。R13281正文所列[效应量数据集](https://data.mendeley.com/datasets/fwwszfp78n/1)的公开文件接口返回403；本次有关区间差异的判读据正式出版PDF图5–6与正文。
 
 从R11844参考文献52追至早期原始研究Johansen & Bakke (2006)。旧库early_related_references_utf8.csv保留同一DOI及多个综述引用位置，无R编号。Crossref完整摘要可读；期刊PDF返回403。R13862的Minho机构库登记页仅列正文PDF，未取得Appendix S1。
+
+上海时间12月9日按电子上线字段补查12月9日单日，沿用三组概念、分别限制及不限制体裁，6个PubMed检索均返回0条，retmax 9999。[实际检索式与响应](pubmed_20261209.json)。
