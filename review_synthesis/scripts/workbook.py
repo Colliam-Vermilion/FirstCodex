@@ -10,7 +10,7 @@ from openpyxl.utils import get_column_letter
 ROOT = Path(__file__).resolve().parents[1]
 SHEETS = [
     ('既有综述对照', 'review_overlap'), ('主题覆盖与章节判断', 'topic_coverage'),
-    ('265条初筛', 'screening_265'), ('逐项证据', 'claims'),
+    ('ES&T机制及引文', 'est_citation_audit'), ('265条初筛', 'screening_265'), ('逐项证据', 'claims'),
     ('实验关联', 'study_links'), ('未决问题', 'pending'),
     ('来源与口径', 'sources'), ('原件路径检查', 'assets'),
 ]
