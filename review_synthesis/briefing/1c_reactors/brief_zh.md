@@ -1,6 +1,68 @@
-# 微曝气消化中的残酸、转化时间与甲烷回收
+# 从酸的去向判断甲烷回收
 
-## 汇报先讲这三点
+[投屏、原件定位及三组可编辑衡算](reactor_table.xlsx) · [逐篇核读与待核清单](progress_delta.csv) · [第一批快照](https://github.com/Colliam-Vermilion/FirstCodex/tree/dc813dc1ceca453953bde1164ab724057f89befe/review_synthesis/briefing/1c_reactors)
+
+## 汇报先讲的三个修订
+
+**1．§2.3 保留相似酸峰和相反甲烷响应，收窄对“消耗速度”的表述。** 玉米秸秆低、高剂量的酸峰为2.37与2.40 g/L，40天甲烷相对无氧约增8%与降11% [1]。相近峰高不能预测甲烷，采样峰日也不能定位总消费超过总生成的精确时点。黑水中把投氧从50增至150 mg O₂/L/周期，出水酸从325降至199 mg/L，同时水解效率从37.7%降至25.1%，甲烷生成效率虽回升至24.6%，仍低于无氧的39.9% [3，Fig.1]。**底物少生成也会留下更少的酸。** 建议将 “The peaks indicate when acid consumption overtook production” 改为 “The sampled maxima mark a change in net acid accumulation. They do not resolve the rates of acid formation and uptake.”
+
+**2．§4.1 在象草恢复案例之后加入同一配比的负荷反例。** 餐厨垃圾与污泥按VS 80∶20共消化，低、中、高负荷下甲烷产率依次表现为显著增加、数值略降但未显著、显著下降。已有酸积累并不保证增加一个消费者就能解除限制。只有当积累的产物确实抑制上游、清除它能恢复通量、下游还有转化余量时，才预期有动力学收益；能否增产另取决于释放的电子有多少回到甲烷。下表给出了目前最值得加进正文的一组数。
+
+**3．§4.2–4.3 将日速率、累计缺口和离开系统的底物分开。** 保留原稿表2，把20.1%标为直接氧化至多可覆盖的比例，47.1%标为累计缺口缩小比例。补一项独立的同条件日速率核验和一次换气导致的短时下降。§4.3 的 [45] 将 *unmixed controls* 改为 *controls without air injection*，所有组每天都手摇。能否追回早期缺口取决于恢复时还剩多少可利用底物；换气造成的稀释、取气及溶解气变化须先排除。
+
+### 最值得投屏的负荷对照
+
+[Chuenchart 等，2025](https://doi.org/10.1016/j.biortech.2025.132398)，Fig.2a–k、§3.2.2、补表S2与补图S1b。35°C，HRT 20 d，均有沼气回流，无氧→隔日按ORP升高25 mV控制投氧。表取补图同一负荷试验的显示均值，显著性沿用作者对甲烷的检验。
+
+|进料负荷 g VS/L/d|总酸 mg乙酸当量/L|乙酸 / 丙酸 mmol/L，各自前→后|甲烷 NmL/g VS|解释|
+|---:|---:|---|---|---|
+|2.25|758→802|1.90→1.80 / 0.21→0.15|385→403，+4.4%|总滴定量略升，两项单酸均值略降|
+|4.0|1434→2109|2.33→7.95 / 0.22→1.61|434→430，未显著|酸已明显累积，产率的均值差仍小|
+|6.0|2757→5925|18.11→79.42 / 1.87→6.78|470→419，−10.9%|失稳前已以乙酸积累为主，sCOD也升高|
+
+最强反例是 [Nguyen 等，2019，Fig.2B–C](https://doi.org/10.1016/j.watres.2019.115080)。象草在5 g VS/L/d失稳后启动间歇投氧，12天内总酸9.2→3.0 g乙酸当量/L，甲烷40→114 NmL/g VS。另两次运行也恢复，却均缺同历史无氧恢复对照。[38] 的两个组学样本系列复用了这些运行，不能增加独立支持。关键在于原来积累的酸能否被下游利用。仅用负荷高低、原料名称或起始酸浓度预测方向，都会遇到反例。
+
+**限定与可检验预期。** 共消化各阶段的氧输入随ORP调整，29–82 mL O₂/L/d是全研究范围。高负荷失稳点被剔除，部分化学指标只剩一次运行。氨、时期和进料负荷共变。配比试验在同为80∶20、2.25负荷时为378→377，负荷试验合并运行才见385→403，不能挑一个当作第二项独立验证。配比试验40∶60的VFA/碱度正文与补图也不符。故不采纳普适的碱度分界。若原有限制是产物抑制，应先见乙酸等下降伴随母酸净转化加速，并在产物利用能力保留时才见额外甲烷；若乙酸本身已不能及时利用，则预期乙酸留存或外排增加。负荷系列支持条件性预测，未直接分解通量。
+
+## §4.1 先区分解除抑制和增加底物供给
+
+[上一任务的机制证据](../3_mechanisms/evidence.csv)给出了真正能分辨机制的参照。2BE.a 中 *Syntrophomonas wolfei* 与 *Methanospirillum hungatei* 已受乙酸抑制，引入 *Methanosarcina barkeri* 后丁酸转化才恢复。2MG.c 中 *S. zehnderi* 与 *M. formicicum* 的辛酸共培养在2%顶空氧下有无 I1 和 I2 伙伴时辛酸消耗分别为2.1与0.1 mmol/L；2DU.a 是另瓶甲酸和氢的去向。不能把这些结果拼成反应器内的碳收支。在本轮直接消化案例中，残酸与甲烷确有分离，尚未找到同一中间物消费速率与其碳最终进入甲烷比例的直接双测。建议把“决定”降为“限制可能获得的收益”，保留原稿提出的无氧基线活性比较。
+
+- [Fu 等，2016，Figs.1、4](https://doi.org/10.1016/j.cej.2015.11.070) 的热消化玉米秸秆低量组VS去除49.3%→54.3%，累计甲烷增加16.5%。另瓶乙酸和氢营养产甲烷速率也较高，但接种物分别来自不同处理且测定时供气也不同，无法识别投气前的限速步。[35] 的麦秸高量组可溶糖峰反而升约15%、累计甲烷降约4%。两例共同限定“更多可溶物足以增产”。
+- [Mahdy 等，2020，Figs.1–3](https://doi.org/10.1016/j.chemosphere.2020.126687) 鸡粪批次30 mL空气/g投入VS时H₂S降低58%，甲烷190→335 mL/g投入VS。50剂量降至199，仍略高于无氧。硫化物缓解及无机硫耗氧都是替代解释，气相H₂S降幅不能直接换算氧分配。
+- [Wang 等，2025，Fig.1、3及Table S1](https://doi.org/10.1021/acs.est.5c04187) 的两台UASB同加铁，N₂同时间表对间歇氧。第104–124天酚去除28.64%→78.31%，甲烷0.83→1.53 L/L/d。自由基检测提示铁循环可能参与难降解底物转化，不能把增益一概归为兼性伙伴耗酸。按正文对照日量与去除负荷重算约236 mL/g去除COD，与所报248.71不合，建议只引体积速率。此例限于富铁含酚系统。
+
+## §4.2 另外三种时间证据各能排除什么
+
+**同负荷日均速率允许核验名义氧量。** [Zhao 等，刊年2027、在线2026，Table 2、Fig.1c、Table S3](https://doi.org/10.1016/j.biortech.2026.135704) 每天投空气1分钟。以各自无空气组为参照，33.3 mL/L/min下9/9均值较高，66.7下6高3低。分母为一个试验系列的9种TS×HRT条件，每行两个处理共用一个对照。高量在全部9格都低于中量。按同温压、21%氧算，高量上限约7.0 mL CH₄/L/d，三处日均缺口却为40、70、30（负荷4.7、4.8、6.7）。三处差额都小于两组SD之和（仅作敏感性提示），不能确认真实差额显著超限。每天开盖换料、吹氮和混合还会改变气体回收。表2的比产率表头为TS而正文为VS，故仅复算体积速率。详见 **Dry digestion**。
+
+**顺序改变剂量只能检验量级。** [Xiong 等，2026，§2.2、§3.1、Figs.1–2](https://doi.org/10.1016/j.jece.2026.125159) 每日4次，每次100 min × 0.5 mL空气/min × 0.21，除以4 L，最高量10.5 mL O₂/L/d。按约2 g VS/L/d，直接氧化容量约2.63 mL CH₄/g投入VS。6%与10% TS的最高剂量期相对早先无氧期分别低144.9、139.3，约为上限的55、53倍。即使把前两期的氧也全部算给末期进料，上限也仅约4.59。两条曲线来自同一研究，每期15 d短于28.6或47.6 d的HRT。比较的是阶段产率，缺少同时运行的无氧反事实，不能把差额写成氧引起的累计损失。10% TS下，末期酸从约1.6升至3.0 g/L，却仍低于第15天的约4.6。选错参照日会把积累写成缓解。详见 **Food waste**。
+
+**短时下降也有物理原因。** [Sheets 等，2015，§3.2及Fig.1a、c](https://doi.org/10.1016/j.biortech.2015.01.011) 的柳枝稷固态批次在第10、20、30天各换入100 mL空气，顶空氧达5–8%，甲烷比例很快回升，70天累计甲烷未检出空气处理效应。置换和稀释即可造成短时读数下降，不能仅凭反弹认定微生物已复苏。相反，[35] 的连续麦秸与牛浆体系第一HRT未见改善，第二HRT稳态才由259升到276 mL/g VS。两例表明短窗可高估损害，也可漏掉后期增益。接种前介质预曝的[40]两批峰速率均低、仅一批终点趋近，适合作旁证。
+
+**建议修改[41]的计量措辞。** [Piaggio 等，§2.1、pp6–7及SI A](https://doi.org/10.1021/acsestwater.3c00544) 是液相间歇通空气、膜分离出水。约55 mL O₂/d在0°C、1 atm下相当于约78.5 mg O₂/d。文中112 mg COD/d计入作者所用动力学和计量常数，不能直接称为同一电子上限。约1300 mg COD/d来自最大日产气估算，气路受阻。可保留量级对照，建议写 “Their kinetic and stoichiometric estimate of potential aerobic degradation was 112 mg COD per day.” 总气均值乘甲烷比例均值不能给出同窗累计甲烷。
+
+## §4.3 只有离开系统的那部分才构成外排损失
+
+[Yang 与 Deng，2020，Table 1和Fig.5](https://doi.org/10.1016/j.biortech.2020.124047) 的猪场废水试验特别适合接在[45]之后。同一空气混合组相对静置组，残酸434→351 mg/L、甲烷1.147→1.371 L/L/d；改用等流量沼气混合作参照，残酸313→351、甲烷1.288→1.371，甲烷比例却60.6%→53.8%。后一个对照把速率优势缩至6.4%。气提、溶解气和气体组成仍然不同，不能把余差完全分配给氧。两组比较只计一个系列。
+
+[Li 等，2022，Table 1、Fig.1、SI S1–2](https://doi.org/10.1016/j.watres.2022.118850) 的侧流装置在相同负荷下，III末到IV期乙酸1.77→0.33、丙酸1.42→0.56 g/L，甲烷245.6→287.8 mL/g VS。对照提前失稳，直接曝气组又没有同体积回路。不能把阶段均值和崩溃末点配成供氧位置效应。内部循环量也不能从净出流直接扣除。
+
+[Duarte 等，2018，实验1、Fig.2及讨论](https://doi.org/10.1021/acs.est.8b00894) 的进料槽接触空气组与还原对照在高油酸负荷下均停产；停料23天后，前者留存棕榈酸降91%，后者无可测下降。取泥后改喂乙醇才有另一次甲烷活性测定。不能把这瓶甲烷记在原先棕榈酸名下。若要判定延迟是否变成外排损失，比较恢复前各酸净出流积分 ∫Q外排 C酸 dt、罐内库存变化及恢复后的累计甲烷，扣除进料携入并核溶解甲烷。若外排确为瓶颈，减少净外排应在下游恢复后缩小同进料累计缺口；若酸留在系统内而缺口持续，则应另查持续抑制、其他终产物和生物量。
+
+### English text for §4.1 and §4.3
+
+The response to aeration changed with loading even when the feed mixture remained the same. Chuenchart et al. (2025) codigested food waste and sewage sludge at an 80:20 ratio on a volatile solids basis. In their loading experiment, intermittent aeration increased methane yield from 385 to 403 NmL per gram of VS at 2.25 g VS per litre per day. At a loading of 4, acetate and propionate accumulated without a significant change in methane yield. At 6, acetate accounted for most of the measured acid pool and methane yield fell from 470 to 419 NmL per gram of VS before reactor failure. These responses qualify the recovery observed in acidified grass digesters (Nguyen et al., 2019). Removing a fermentation product can accelerate an upstream reaction if that product was inhibiting it. The methane benefit then depends on how much of the additional supply the downstream community can use.
+
+The choice of mixing control can change the interpretation of residual acids. In swine wastewater digesters, Yang and Deng (2020) measured lower VFA concentrations with air mixing than without mixing, but higher concentrations with air than with biogas supplied at the same flow rate. Volumetric methane production was highest with air in both comparisons. A reduction in residual acids therefore provides little evidence of improved retention on its own. If delayed uptake limits recovery, the amount of acid discharged before uptake resumes should help explain how much of the initial methane deficit persists.
+
+### 证据范围及交接
+
+两批共22篇、23个实验系列、35组比较记录，含多剂量合并展示和原证据复用。主表 **Full comparisons** 16篇、17系列、28组，保留前后比较和气混，但明示参照类型；**Other evidence** 6篇7组，包括无明确方向、气体口径、侧流或配置不同、进料或接种前暴露、产酸专用。比较键是一组共享设计的记录，非独立效应数。仅在[45]内按相同端点作方向计数，整个试集不投票。28组中有一组高空气内部比较无匹配零量。Zhu 2022a/b 是两项实验；Tsapekos 批式与连续分列；同篇多负荷、顺序期和共用对照不作独立复现。
+
+任务书24篇中18篇已有逐组记录，另4篇为R13876和新版[40–42]。其余6篇与7项扩展候选见 **Queue** 及CSV，R07202只登记关联。原工作簿未随附件提供，24篇DOI重合核对结果见 **DOI crosswalk**，不能据此认定旧表29行已逐行验收。本次没有修改手稿、共享表、总状态或另一任务的文件。以下保留首批数值依据和§2.3过渡段。
+
+## 第一批 · 汇报图与原始比较
 
 **原稿表2可保留，图上请将“呼吸损失”写成“直接氧化的条件上限”。** [Zhu 等 2022a，Fuel，Table 3](https://doi.org/10.1016/j.fuel.2022.123604) 的高剂量组，第13天名义投氧至多覆盖甲烷平均缺口的 **20.1%**，第40天相对第13天的缺口缩小 **47.1%**。两数都以第13天的51.8为分母，不能相加拆分损失。只看第40天，氧量在计量上似乎足够，这个解释在前26天不成立。条件为同气体状态、同VS分母和按日投氧，详见下表。
 
